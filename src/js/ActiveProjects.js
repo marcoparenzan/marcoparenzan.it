@@ -4,6 +4,7 @@
     if (!this.root) return;
     this.list = this.root.querySelector('[data-project-list]');
     this.status = this.root.querySelector('[data-project-status]');
+    this.count = this.root.querySelector('[data-project-count]');
     this.projects = this.catalog();
   }
 
@@ -19,6 +20,9 @@
       { repo:'orbitavintage', name:'Orbita Vintage', area:'Culture / Web', language:'JavaScript', description:'Trasmissioni dal futuro passato: B-movie, invasioni, esplorazioni spaziali e futuri impossibili raccolti da YouTube.', accent:'violet', website:'https://www.orbitavintage.it' },
       { repo:'RalfAI', name:'RalfAI', area:'AI / Developer tools', language:'C#', description:'Un agente autonomo da riga di comando per sviluppare applicazioni e svolgere attività di coding.', accent:'azure' },
       { repo:'PySharp', name:'PySharp', area:'Runtime / .NET', language:'C#', description:'Interprete Python 3.x scritto da zero in C# e .NET 10, incorporabile come libreria senza runtime CPython nativo.', accent:'lime', website:'https://www.pysharp.it/' },
+      { repo:'IndustrialSimExperiments', name:'Industrial Sim Experiments', area:'Industrial IoT / Simulation', language:'C#', description:'Piattaforma modulare per simulare processi industriali in tempo reale ed esporli tramite adapter OPC UA, MQTT e dashboard console.', accent:'azure' },
+      { repo:'ontly', name:'ontly', area:'Domain modeling / Code generation', language:'C#', description:'Compilatore di contratti YAML domain-first che genera modelli fortemente tipizzati per C# e Python a partire da regole condivise.', accent:'violet' },
+      { repo:'MicroTalk', name:'MicroTalk', area:'Industrial automation / Compiler', language:'.NET', description:'Compilatore sperimentale per un sottoinsieme incrementale di IEC 61131-3 Structured Text, distribuito come tool globale .NET.', accent:'lime' },
       { repo:'TheIoTThing', name:'TheIoTThing', area:'IoT / Orchestration', language:'C#', description:'Orchestratore di servizi a plugin con host Blazor, API HTTP e flussi dataflow visuali configurabili in YAML.', accent:'azure' },
       { repo:'TheMESThing', name:'TheMESThing', area:'Industry / MES', language:'C#', description:'Piattaforma MES su .NET 10 con Azure IoT Hub, produzione, monitoraggio macchine, OEE/KPI e integrazione Microsoft 365.', accent:'violet' },
       { repo:'communityactivity', name:'Community Activity', area:'Community / Knowledge', language:'Content', description:'Presentazioni, esempi e materiali degli eventi 1nn0va organizzati a Pordenone, con slide e demo degli speaker.', accent:'lime' },
@@ -32,12 +36,8 @@
     return node.innerHTML;
   }
 
-  color(accent, type='text') {
-    const colors = { lime:'lime', azure:'azure', violet:'violet' };
-    return `${type}-${colors[accent] || 'lime'}`;
-  }
-
   render() {
+    if (this.count) this.count.textContent = String(this.projects.length);
     this.list.innerHTML = this.projects.map((project, index) => {
       const updated = project.updatedAt ? new Intl.DateTimeFormat('it-IT', {day:'2-digit',month:'short',year:'numeric'}).format(new Date(project.updatedAt)) : 'Dati locali';
       const description = project.apiDescription || project.description;

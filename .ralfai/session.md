@@ -93222,3 +93222,1285 @@ La pagina dedicata include:
 
 ---
 
+### USER — 16:26:45
+
+Tra i progetti personali, puoi aggiungere:
+https://githb.com/marcoparenzan/IndustrialSimExperiments
+https://github.com/marcoparnzan/ontly
+https://github.co/marcoparenzan/MicroTalk
+https://github.com/maroparenzan/TheMESThing
+https://github.com/macoparenzan/BlobBridge
+
+---
+
+### TOOL — FileSystem.ReadFile — 16:26:49
+
+args: relativePath=PROMPTS.md
+result: # Registro obiettivi
+
+1. **Richiesta:** "Nel menù sopra vorrei fare un menù unico \"Interessi\" con IoT, C64, Games, Fumetti, Corsi Universitari, Orbita Vintage. Ogni interesse ha una sua cartella dedicata in cui dentro si svilupperanno."
+   **Intervento previsto:** riorganizzare la navigazione in un menu unico “Interessi” e spostare ogni area nella propria cartella, aggiornando tutti i percorsi interni e mantenendo compatibilità con i vecchi URL.
+
+2. **Richiesta:** "Vorrei aggiornare la pagina di IoT con i seguenti temi con pagine dedicate: Azure IoT Hub, Azure Event Grid, Azure IoT Operations, OPC UA, Ontologia, Fabric IQ, Microsoft Fabric."
+   **Intervento previsto:** trasformare la sezione IoT in un indice tematico e creare sette pagine dedicate, collegate tra loro e predisposte per futuri approfondimenti.
+
+3. **Richiesta:** "tra i fumetti le pagine legate ad un tema comune vanno in sottocartelle"
+   **Intervento previsto:** raggruppare fisicamente le pagine Fumetti in sottocartelle tematiche, aggiornando collegamenti, import e navigazione, e mantenendo compatibili i vecchi URL.
+
+4. **Richiesta:** "Vorrei creare un altro interesse: Embedded Electronics for IoT. OPTA; Arduino e Arduino Q; ESP32; Raspberry Pi; RP2040/2050; nanoFramework. Famiglie di prodotti: Shelly, Tuya, Tapo, TP-Link, Tenda."
+   **Intervento previsto:** creare una nuova area Embedded Electronics con cartella dedicata, indice diviso tra piattaforme e prodotti, pagine specifiche per ogni tema e integrazione nel menu Interessi.
+
+5. **Richiesta:** "Aggiungi un interesse sulla filosofia. L'interesse è legato nel processo di sviluppo software. Le metafore; il domain; l'espressività dei linguaggi di programmazione; Aristotele; Object Orientation; Domain Driven Design; L'ente."
+   **Intervento previsto:** creare una sezione Filosofia e Software con cartella dedicata, indice concettuale e sette approfondimenti collegati, aggiungendola al menu Interessi.
+
+6. **Richiesta:** "In IoT aggiungerei un punto Unified Namespace, MQTT, TimeSeries, Anomaly Detection ISA 95 ISO 22400 Siemens S7"
+   **Intervento previsto:** ampliare IoT con sette pagine dedicate a comunicazione, architettura dati, analytics, standard industriali e integrazione PLC, riorganizzando l’indice per aree tematiche.
+
+7. **Richiesta:** "Vorrei aggiungere un interesse Film: War Games, Blade Runner, Apollo 13, Star Trek, Star Trek tutto totale (serie, film)."
+   **Intervento previsto:** creare una sezione Film con schede dedicate ai tre film e una guida completa a Star Trek, organizzata in sottocartelle per film e franchise e collegata dal menu Interessi.
+
+8. **Richiesta:** "aggiungi dei film: Gumball, Cannonball Run"
+   **Intervento previsto:** aggiungere due schede nella raccolta Film, interpretando “Gumball” come *The Gumball Rally* e creando anche la pagina di *The Cannonball Run*, con contesto, trama, temi e navigazione coerente.
+
+9. **Richiesta:** "Aggiungi https://json-structure.org/ all'IoT"
+   **Intervento previsto:** verificare la risorsa JSON Structure e aggiungerla alla sezione IoT con una pagina dedicata e un collegamento alla fonte ufficiale.
+
+
+---
+
+### TOOL — FileSystem.WriteFile — 16:26:58
+
+args: relativePath=PROMPTS.md, content=# Registro obiettivi
+
+1. **Richiesta:** "Nel menù sopra vorrei fare un menù unico \"Interessi\" con IoT, C64, Games, Fumetti, Corsi Universitari, Orbita Vintage. Ogni interesse ha una sua cartella dedicata in cui dentro si svilupperanno."
+   **Intervento previsto:** riorganizzare la navigazione in un menu unico “Interessi” e spostare ogni area nella propria cartella, aggiornando tutti i percorsi interni e mantenendo compatibilità con i vecchi URL.
+
+2. **Richiesta:** "Vorrei aggiornare la pagina di IoT con i seguenti temi con pagine dedicate: Azure IoT Hub, Azure Event Grid, Azure IoT Operations, OPC UA, Ontologia, Fabric IQ, Microsoft Fabric."
+   **Intervento previsto:** trasformare la sezione IoT in un indice tematico e creare sette pagine dedicate, collegate tra loro e predisposte per futuri approfondimenti.
+
+3. **Richiesta:** "tra i fumetti le pagine legate ad un tema comune vanno in sottocartelle"
+   **Intervento previsto:** raggruppare fisicamente le pagine Fumetti in sottocartelle tematiche, aggiornando collegamenti, import e navigazione, e mantenendo compatibili i vecchi URL.
+
+4. **Richiesta:** "Vorrei creare un altro interesse: Embedded Electronics for IoT. OPTA; Arduino e Arduino Q; ESP32; Raspberry Pi; RP2040/2050; nanoFramework. Famiglie di prodotti: Shelly, Tuya, Tapo, TP-Link, Tenda."
+   **Intervento previsto:** creare una nuova area Embedded Electronics con cartella dedicata, indice diviso tra piattaforme e prodotti, pagine specifiche per ogni tema e integrazione nel menu Interessi.
+
+5. **Richiesta:** "Aggiungi un interesse sulla filosofia. L'interesse è legato nel processo di sviluppo software. Le metafore; il domain; l'espressività dei linguaggi di programmazione; Aristotele; Object Orientation; Domain Driven Design; L'ente."
+   **Intervento previsto:** creare una sezione Filosofia e Software con cartella dedicata, indice concettuale e sette approfondimenti collegati, aggiungendola al menu Interessi.
+
+6. **Richiesta:** "In IoT aggiungerei un punto Unified Namespace, MQTT, TimeSeries, Anomaly Detection ISA 95 ISO 22400 Siemens S7"
+   **Intervento previsto:** ampliare IoT con sette pagine dedicate a comunicazione, architettura dati, analytics, standard industriali e integrazione PLC, riorganizzando l’indice per aree tematiche.
+
+7. **Richiesta:** "Vorrei aggiungere un interesse Film: War Games, Blade Runner, Apollo 13, Star Trek, Star Trek tutto totale (serie, film)."
+   **Intervento previsto:** creare una sezione Film con schede dedicate ai tre film e una guida completa a Star Trek, organizzata in sottocartelle per film e franchise e collegata dal menu Interessi.
+
+8. **Richiesta:** "aggiungi dei film: Gumball, Cannonball Run"
+   **Intervento previsto:** aggiungere due schede nella raccolta Film, interpretando “Gumball” come *The Gumball Rally* e creando anche la pagina di *The Cannonball Run*, con contesto, trama, temi e navigazione coerente.
+
+9. **Richiesta:** "Aggiungi https://json-structure.org/ all'IoT"
+   **Intervento previsto:** verificare la risorsa JSON Structure e aggiungerla alla sezione IoT con una pagina dedicata e un collegamento alla fonte ufficiale.
+
+10. **Richiesta:** "Tra i progetti personali, puoi aggiungere: IndustrialSimExperiments, ontly, MicroTalk, TheMESThing, BlobBridge" (URL GitHub forniti con alcuni refusi).
+   **Intervento previsto:** verificare e normalizzare i repository indicati, aggiungere i nuovi progetti alla pagina Progetti attivi ed evitare duplicati per TheMESThing e BlobBridge già presenti.
+
+result: OK — written PROMPTS.md (3505 chars)
+
+---
+
+### TOOL — FileSystem.ListFiles — 16:27:01
+
+args: 
+result: [DIR]  .git
+[FILE] .git\COMMIT_EDITMSG
+[FILE] .git\config
+[FILE] .git\description
+[FILE] .git\FETCH_HEAD
+[FILE] .git\HEAD
+[DIR]  .git\hooks
+[FILE] .git\hooks\applypatch-msg.sample
+[FILE] .git\hooks\commit-msg.sample
+[FILE] .git\hooks\fsmonitor-watchman.sample
+[FILE] .git\hooks\post-update.sample
+[FILE] .git\hooks\pre-applypatch.sample
+[FILE] .git\hooks\pre-commit.sample
+[FILE] .git\hooks\pre-merge-commit.sample
+[FILE] .git\hooks\pre-push.sample
+[FILE] .git\hooks\pre-rebase.sample
+[FILE] .git\hooks\pre-receive.sample
+[FILE] .git\hooks\prepare-commit-msg.sample
+[FILE] .git\hooks\push-to-checkout.sample
+[FILE] .git\hooks\sendemail-validate.sample
+[FILE] .git\hooks\update.sample
+[FILE] .git\index
+[DIR]  .git\info
+[FILE] .git\info\exclude
+[DIR]  .git\logs
+[FILE] .git\logs\HEAD
+[DIR]  .git\logs\refs
+[DIR]  .git\logs\refs\heads
+[FILE] .git\logs\refs\heads\main
+[DIR]  .git\logs\refs\remotes
+[DIR]  .git\logs\refs\remotes\origin
+[FILE] .git\logs\refs\remotes\origin\HEAD
+[FILE] .git\logs\refs\remotes\origin\main
+[DIR]  .git\objects
+[DIR]  .git\objects\01
+[FILE] .git\objects\01\78164986ca1dd892f81cd7d9ec32e663d3d731
+[DIR]  .git\objects\02
+[FILE] .git\objects\02\1a4e6a149dec451bae033d97319ad9c815c3da
+[FILE] .git\objects\02\25b74c8bf876e38e017c02d7fae4b66807ca0a
+[FILE] .git\objects\02\54fafed25c44133fdc323f3bdc78f3f1187523
+[FILE] .git\objects\02\7ed4140dac81ecbb27389a7354bba969cd99e2
+[FILE] .git\objects\02\e8aadb830a9ae81053c1eac117597acce576b3
+[DIR]  .git\objects\03
+[FILE] .git\objects\03\5d5b0ab84859930aeab8d8c34e4deae6b2cc6c
+[FILE] .git\objects\03\628d35be166a8da42c49527e7ba6fc14af96dd
+[FILE] .git\objects\03\fa111a2000647c37a929f590115a099fb16607
+[DIR]  .git\objects\04
+[FILE] .git\objects\04\e30e390ff99443fcf762f03f580568f4f32c43
+[DIR]  .git\objects\05
+[FILE] .git\objects\05\1497ef4f94a1e33bcbb690d54a800e633fc3f9
+[FILE] .git\objects\05\1b2a739f34dc734bbe2196fd8123061c21f4f8
+[DIR]  .git\objects\06
+[FILE] .git\objects\06\32f85ebd28c6cc8c4a24e19ecf5bdb3c751b95
+[DIR]  .git\objects\07
+[FILE] .git\objects\07\04b44466cf8ff78756dd69fdbcb1e2235f4dcc
+[FILE] .git\objects\07\540f2c6c48822701c45828de99b8dfacf5c911
+[FILE] .git\objects\07\6f73144018a82563a673a123d68da4f08292e4
+[DIR]  .git\objects\08
+[FILE] .git\objects\08\d9a536ee16f89ada53477fee35cf414f8911ee
+[DIR]  .git\objects\09
+[FILE] .git\objects\09\70b81797679948ddf0a027ccd0cbc3ce95c834
+[DIR]  .git\objects\0a
+[FILE] .git\objects\0a\d8564e5c5b5f9b9e05263e9c30d2199f1b6c44
+[DIR]  .git\objects\0b
+[FILE] .git\objects\0b\58e67415c6f3f9567c6da58b1ec5989eae98db
+[FILE] .git\objects\0b\b4b0f108904aeb3388c7c760a2183aa9b51369
+[DIR]  .git\objects\0c
+[FILE] .git\objects\0c\9231e3919dd65aa7da6518a5dce6080b51c492
+[FILE] .git\objects\0c\9deb74832f0c1ec07d2c9dbeb17d9e9ebd627c
+[FILE] .git\objects\0c\baeb5732935a827d209950ae3902800af3631b
+[DIR]  .git\objects\10
+[FILE] .git\objects\10\3e56e2ad26849b3ce423d12c8b4123cd8b26a7
+[DIR]  .git\objects\11
+[FILE] .git\objects\11\834aa59aa1d0ec53a83168ff30436a7534cd6a
+[DIR]  .git\objects\12
+[FILE] .git\objects\12\af984542f6ac7379779ab088786ae5f9294b9b
+[DIR]  .git\objects\16
+[FILE] .git\objects\16\63fd063fe892295e949f12726d59eefa6fe1c6
+[DIR]  .git\objects\18
+[FILE] .git\objects\18\f0fc007f0facae041d4435807d6a0fe9eabc7c
+[DIR]  .git\objects\19
+[FILE] .git\objects\19\1fe29a8257141363c14e985e1f1cb0e3ca20b3
+[FILE] .git\objects\19\94f5806a7cbbbe8e2ee0b5308670fae45569ec
+[FILE] .git\objects\19\bcc3542bb8ced31cc4087ed8c8fb38e1e87c61
+[DIR]  .git\objects\1a
+[FILE] .git\objects\1a\239342f947b66c0b12e92db4bf230237f624c0
+[DIR]  .git\objects\1c
+[FILE] .git\objects\1c\1dfc968ac9b2c4494a8f90d47d490b040847ec
+[FILE] .git\objects\1c\cc2dde9a782d37beb9cec766d61403f67ceb42
+[DIR]  .git\objects\1d
+[FILE] .git\objects\1d\6cb89d0591adbc3085feffb9803eeb0fc9c8fc
+[DIR]  .git\objects\1f
+[FILE] .git\objects\1f\7b5a38553cf2a01abf299eb3c62017485fc656
+[FILE] .git\objects\1f\b6af4f7736672ca37458ed8a728039d9db6464
+[DIR]  .git\objects\20
+[FILE] .git\objects\20\d929f40a9366010ebf6ca623960f29111f2ee9
+[DIR]  .git\objects\21
+[FILE] .git\objects\21\fe47440f0d0c23db7c01ab3a0f275cd531981a
+[DIR]  .git\objects\22
+[FILE] .git\objects\22\745feed221b63bf76f63cce45b7d45398812ab
+[FILE] .git\objects\22\7c8a1a56479f864b31fa6c1008297f3ba311a7
+[DIR]  .git\objects\23
+[FILE] .git\objects\23\841178dbe0708e1fd3d70fc13dd4ccf57f01bd
+[DIR]  .git\objects\25
+[FILE] .git\objects\25\1acf101f186b96a343da1c98c0e3e09decd19e
+[FILE] .git\objects\25\4af2cd0b9571af22e05eefdd1d7ed549d5e273
+[FILE] .git\objects\25\ef46f669ae8a87764141dee15bb1133edada6e
+[DIR]  .git\objects\26
+[FILE] .git\objects\26\409b7ee8720550679f77f6b8669e349d89313b
+[DIR]  .git\objects\27
+[FILE] .git\objects\27\05c28d73fc2e7b631d0aaf9af98332eacdb92d
+[FILE] .git\objects\27\63fb29b6ae89f29316b1f0d7422554792de429
+[FILE] .git\objects\27\7c414b2f55eb0201fb4b982255d7b0846e6faf
+[FILE] .git\objects\27\ebcb72644648f3c1f36c3d4cd84a5b24bae9a3
+[DIR]  .git\objects\29
+[FILE] .git\objects\29\49063f66dce1087cf93bbdb78ab5161d9fc490
+[DIR]  .git\objects\2a
+[FILE] .git\objects\2a\4b8ab622e390b0475b4008811e1266d6766358
+[FILE] .git\objects\2a\4f1e3a55c70c92a118664c2dde12fd78bba935
+[FILE] .git\objects\2a\a65b7a55a51e2d2c4ae1f031ef8d6bdbc4d068
+[DIR]  .git\objects\2b
+[FILE] .git\objects\2b\7cb5c8da6f95ea3824a632e8177ad50b08f807
+[FILE] .git\objects\2b\ceea8d6b243b0a1520d9ac4a222a4bcede5c6e
+[DIR]  .git\objects\2c
+[FILE] .git\objects\2c\8bfb967ec50d5c75426381524700113d3b4994
+[FILE] .git\objects\2c\c8248ed54b24ca844e551befbac2cb404e81d8
+[DIR]  .git\objects\2d
+[FILE] .git\objects\2d\7c4a25473e4fb5b9b7d282394c1b72418e22ea
+[FILE] .git\objects\2d\c08a3b6dea95800b2bc64ce6e862783317b7c4
+[DIR]  .git\objects\2e
+[FILE] .git\objects\2e\2bc6f21ad51bd65fd195afff33f01683c21c73
+[DIR]  .git\objects\2f
+[FILE] .git\objects\2f\a996ea122f22717627ed4d6ac1bcb1f77c8ff2
+[DIR]  .git\objects\31
+[FILE] .git\objects\31\63e30d19b659e1d565f0cf72c8c1a103b65f28
+[DIR]  .git\objects\32
+[FILE] .git\objects\32\5032dfc484f74b249aace3893aa912465c53f6
+[FILE] .git\objects\32\559432db4a7d0988bfe8f168f2878192e28e4b
+[FILE] .git\objects\32\f1cb5f4a1a64f1fa78066c19791c349ea98a68
+[DIR]  .git\objects\34
+[FILE] .git\objects\34\216b2223f97061be9d5b87a29bb55daed3ea87
+[DIR]  .git\objects\36
+[FILE] .git\objects\36\a43568769a61a008f728f5f20bdb045885c24e
+[FILE] .git\objects\36\c745f3244b1c9f371502ebcb9721122993e68b
+[FILE] .git\objects\36\e5f4552156ffdd6e495bce659ed7906594cb0b
+[FILE] .git\objects\36\fa176f0989eae6c2b41e016af75aa341e8e35a
+[DIR]  .git\objects\38
+[FILE] .git\objects\38\83b6f8297ea8c26d3c04929058730b5c3b5296
+[DIR]  .git\objects\39
+[FILE] .git\objects\39\70ad1a2e8aa9a0d1dadda1e1c2f8f7ac258570
+[FILE] .git\objects\39\f3e79d0fa75e031347b96adbc1ce2a1877a22d
+[DIR]  .git\objects\3a
+[FILE] .git\objects\3a\62e9071aa3fd71a22f0081db828b01cc26dc65
+[FILE] .git\objects\3a\7f8505db888c77242331d500eab61bf369ea34
+[DIR]  .git\objects\3b
+[FILE] .git\objects\3b\0e9c21962da4fcafb342598aec6dc0bc435d81
+[FILE] .git\objects\3b\274ea7cf8aaf39fe7d1c5f0134f2abc55f2e53
+[FILE] .git\objects\3b\d24a572552429e9e8f7ddf2fd0f1c01982cbd1
+[DIR]  .git\objects\3c
+[FILE] .git\objects\3c\7fabbd8cf21c7b74dc1dd657d7a132d9401915
+[FILE] .git\objects\3c\c6b04ed77b67ab4d815254185e1a3f47d71596
+[DIR]  .git\objects\3d
+[FILE] .git\objects\3d\861ee12803a6cba84a0db218a0d5111e163582
+[DIR]  .git\objects\3e
+[FILE] .git\objects\3e\d264de72db40f39ff74ab1fc6c574155afefb6
+[DIR]  .git\objects\40
+[FILE] .git\objects\40\b8fa79d03227885ad6c80764ecd289e12f49dd
+[FILE] .git\objects\40\e56eef8d74d06bf540cd82102520760aec67f5
+[DIR]  .git\objects\42
+[FILE] .git\objects\42\b044b77a3decf222dc13cea5c854613aeff9f7
+[FILE] .git\objects\42\bb517178a7513aa1ac7eb4641b9ad9e265ae52
+[DIR]  .git\objects\43
+[FILE] .git\objects\43\16115ce89bee2255b2f04ffced4438e31ad049
+[FILE] .git\objects\43\45ca9f93649028881c3e73b8da343f5429611e
+[FILE] .git\objects\43\9794ad50ffa7f14db2c2193af50b0b05639e60
+[DIR]  .git\objects\44
+[FILE] .git\objects\44\3807618198a7397b5fd426994635f13ec5d998
+[FILE] .git\objects\44\f0596c434f0f69aaaf8b9e50a8667ef1bb4185
+[DIR]  .git\objects\46
+[FILE] .git\objects\46\bae94e89c9db597ce168f3c5997d0c04c613b8
+[FILE] .git\objects\46\bb2331c09369dda436f769f189dacbb45a2a0b
+[DIR]  .git\objects\49
+[FILE] .git\objects\49\0042abfe673c6d76e18e6da3b9d578c500ad6d
+[FILE] .git\objects\49\b855c6b920cf638d592592821a1101975ef092
+[DIR]  .git\objects\4b
+[FILE] .git\objects\4b\c84c8080ed219fc0b1a1eeab337f41002d810d
+[DIR]  .git\objects\4d
+[FILE] .git\objects\4d\6f833f8c2470bd39aa917d19e5e772a3d08f78
+[FILE] .git\objects\4d\b3cbac1bc8dce7024014415f857ec75576b66b
+[DIR]  .git\objects\51
+[FILE] .git\objects\51\a7f987a5f9cfcd1ca617e5eaa7285d8c7969b4
+[FILE] .git\objects\51\ee2466aeb996633bdb8511f2920ff5db9df6e2
+[DIR]  .git\objects\52
+[FILE] .git\objects\52\4c8a01db546de68650ebd82a472aa38a95bbde
+[FILE] .git\objects\52\fefea36b5ea6338462a003bbe82ac142526df8
+[DIR]  .git\objects\56
+[FILE] .git\objects\56\564803b5584e3319dff610181911ecf3362a60
+[DIR]  .git\objects\58
+[FILE] .git\objects\58\7256e30ee01f47ae3944816fb4d02a38104f14
+[DIR]  .git\objects\5a
+[FILE] .git\objects\5a\459d43ef7ff053c6cd37b381fa816250afbb80
+[FILE] .git\objects\5a\7831feccff790f786430cc2c978ac87ba55e79
+[FILE] .git\objects\5a\ad49a17315a3596b6a25bd72fa391021c8762f
+[FILE] .git\objects\5a\b67626b3c5dcbc75528f5547412b71c5fb5c16
+[DIR]  .git\objects\5b
+[FILE] .git\objects\5b\74f5e22b0ad13044ed1b8c0ff9faef443213fc
+[FILE] .git\objects\5b\d4d6b19568dcfdb690d16766207ab1b2c23cd3
+[DIR]  .git\objects\5c
+[FILE] .git\objects\5c\4b44f790b2247b998e3ca7a50b0bceec690605
+[FILE] .git\objects\5c\c34097d5f2ddaa409e00a6e92d9603654d4239
+[FILE] .git\objects\5c\ed37242a3cb6724ba4f8a4dead534a7aac3c89
+[DIR]  .git\objects\5d
+[FILE] .git\objects\5d\48479a96e3442b49096865a308af6e225e5db8
+[FILE] .git\objects\5d\97ecdc04252608170107e8aeb33145ae0c9f64
+[DIR]  .git\objects\5e
+[FILE] .git\objects\5e\74e1ac914f55acd9cf68826a416f798e54836b
+[FILE] .git\objects\5e\e43c8a1e11e1705912f9d39ce2104ae42c46cb
+[DIR]  .git\objects\60
+[FILE] .git\objects\60\19ec08539bc94900eac9014633e196aa79a3b7
+[FILE] .git\objects\60\e861c64793dfa65f9ecc26555a9c174f61b4c3
+[DIR]  .git\objects\64
+[FILE] .git\objects\64\56a3e8ed7f20f3ab0e99d02bb562b7f7a7e46b
+[FILE] .git\objects\64\99e71ee92ea3c202ef1b6aafeff8e5bf5664e1
+[DIR]  .git\objects\66
+[FILE] .git\objects\66\83b572eb23868cf8750a11fa2024cf3f22a64c
+[FILE] .git\objects\66\d00569c7441829ffb8810708c8ca9b978a3927
+[FILE] .git\objects\66\deb0b89a2508d28c0bd9369f0defcf4f988b03
+[FILE] .git\objects\66\f5067d1eba939e4f3201b598db9f19bf4d894f
+[DIR]  .git\objects\67
+[FILE] .git\objects\67\6d0a043dad0ed1c4a6a3b00fbae93bcd7dfc7a
+[DIR]  .git\objects\68
+[FILE] .git\objects\68\099c28a0b80c0a5f49af6121c67e38b2228c84
+[FILE] .git\objects\68\c07a930fd64e96188b16b8b3829a15b865e448
+[DIR]  .git\objects\6d
+[FILE] .git\objects\6d\026ede6f09319797e89b116d62231e1583f94f
+[FILE] .git\objects\6d\4886ec5c1afdf1a23792c740a8e32606f65405
+[FILE] .git\objects\6d\abff10511f5af29f5400541d5177a0baf4cab6
+[DIR]  .git\objects\6e
+[FILE] .git\objects\6e\a7ad340daee675abecbd328135815514a1dc4d
+[FILE] .git\objects\6e\c3dc06d764fa84f9338c8b879c2425e1b663df
+[DIR]  .git\objects\6f
+[FILE] .git\objects\6f\a6a2abe30ebeac266a5fdd90a64d68a5ffe9da
+[DIR]  .git\objects\70
+[FILE] .git\objects\70\11ff2af02722af4382aee4753263bc4e3bbf1b
+[DIR]  .git\objects\71
+[FILE] .git\objects\71\86ab0c9eeaf21df0e2bfbe7746696204988d5f
+[DIR]  .git\objects\74
+[FILE] .git\objects\74\06b24eeee5837b08b8ac9be23cf4a3d7943bd9
+[DIR]  .git\objects\75
+[FILE] .git\objects\75\b11b140a9aeae07a03372031f2ce2ddeb6131b
+[DIR]  .git\objects\76
+[FILE] .git\objects\76\02c5b5fb730afe4abdd71012d00b317e332b8b
+[FILE] .git\objects\76\e55d56b1b9d65fe45802f92dfdd964152edb3f
+[DIR]  .git\objects\77
+[FILE] .git\objects\77\520a2e191d54ea9043cc902eebae17ace96093
+[DIR]  .git\objects\78
+[FILE] .git\objects\78\d804377d40391252e4d32c1fb5327f56cf416f
+[DIR]  .git\objects\79
+[FILE] .git\objects\79\0e02441b27614dc6c162c9af113e818403e430
+[FILE] .git\objects\79\26a4051ff9758814b4407e46d603f3c834eeaf
+[FILE] .git\objects\79\6d0ad72db9f08715bf4808a131e4bc76964820
+[FILE] .git\objects\79\873681e47c3dfe8cdf42401b7767057fef5f01
+[FILE] .git\objects\79\d8d34eacdc85413377f4a7e11edee7407536c2
+[DIR]  .git\objects\7b
+[FILE] .git\objects\7b\accc40b2b4167dda5438e31ad7529fda0b5bd5
+[FILE] .git\objects\7b\fe29e657c5c4d8074c22d647222f50edb49f2c
+[DIR]  .git\objects\7c
+[FILE] .git\objects\7c\303156923d517a1881262b9711bb3466c245e6
+[FILE] .git\objects\7c\a0f82a440152b3b8930dc96a2efbc26c564f4c
+[FILE] .git\objects\7c\aa2ecd15dc755871277cfbe916512ebf9960ef
+[DIR]  .git\objects\7d
+[FILE] .git\objects\7d\46e430ffabc4678937a0a0ac31e19008825a9d
+[DIR]  .git\objects\7e
+[FILE] .git\objects\7e\6ff35bfc380fd7cf00d9e04eaa00aa490f24f6
+[FILE] .git\objects\7e\ace775148283685b8fdff880cdaa554c967cdb
+[DIR]  .git\objects\7f
+[FILE] .git\objects\7f\1941c81e80a2a270314016134abbb31065ce83
+[DIR]  .git\objects\80
+[FILE] .git\objects\80\0a6703f941c5c8d6d9f3aa9675c094751e1252
+[FILE] .git\objects\80\2c0c6e236bc1429f4cfdc3432779cf2855edc2
+[DIR]  .git\objects\81
+[FILE] .git\objects\81\1c71c05d52bb90318c7ce0e87622be62e26cc9
+[FILE] .git\objects\81\d65c5c0aea0c13d206ca2784637c6d39cc6609
+[FILE] .git\objects\81\dd32cbf2a964bf312b2277c5342fb5fd4f32cc
+[DIR]  .git\objects\82
+[FILE] .git\objects\82\99178453aa1394ac9ef3aec20300a9eede3010
+[DIR]  .git\objects\84
+[FILE] .git\objects\84\080460ba6e05df48a0e736ddfd3d3ae2be0d8b
+[FILE] .git\objects\84\ae3a81a023641bc50918a0faa1682198e21b87
+[FILE] .git\objects\84\fde43dd4127b6f85aa714e2111a660234f804e
+[DIR]  .git\objects\86
+[FILE] .git\objects\86\71907063225a7ba3f235f3836f923c9b6f430c
+[FILE] .git\objects\86\b4edae3a8db3d11e288a26eb15e0d34b5ede88
+[DIR]  .git\objects\87
+[FILE] .git\objects\87\1446349748466db9d09584e6e3a8d21bdf7eaa
+[FILE] .git\objects\87\be62a1e7ba13d2377c22d1d21cb17aa90e8ea2
+[DIR]  .git\objects\88
+[FILE] .git\objects\88\f6331ab141bda36c5abf367289e38073d6a224
+[DIR]  .git\objects\8a
+[FILE] .git\objects\8a\373143eec92d39fc0f7b3d1742735ae2e4e5e3
+[FILE] .git\objects\8a\71bc18fa0d28d5e7d95c11533c0270a50d114a
+[DIR]  .git\objects\8b
+[FILE] .git\objects\8b\6bd76564a81c769987b391dd9426d292f42904
+[FILE] .git\objects\8b\e7c5142f6d04679b1461625de53a70c225b184
+[DIR]  .git\objects\8c
+[FILE] .git\objects\8c\6d4a2f72a500607c539ac3bd86e686dd987e4c
+[FILE] .git\objects\8c\f001e425f5d0953dcb5f1cdb13330e133319d6
+[DIR]  .git\objects\8d
+[FILE] .git\objects\8d\a4f1348dd2fa02282443594abf78038dc60f8d
+[DIR]  .git\objects\8e
+[FILE] .git\objects\8e\7ebe26ada99e96ba47ec2574f3751877f9aea0
+[DIR]  .git\objects\91
+[FILE] .git\objects\91\6dcadda1a513638c7d2cfb8e1e131d48538601
+[DIR]  .git\objects\92
+[FILE] .git\objects\92\4f7868b892056391a8868f5e0386e5b23bc53f
+[DIR]  .git\objects\93
+[FILE] .git\objects\93\f74a3b76d76e179d50b9849523035f817dc994
+[DIR]  .git\objects\95
+[FILE] .git\objects\95\25304b3ec807dc09f60f9ec7800cdd8fe7e48e
+[DIR]  .git\objects\96
+[FILE] .git\objects\96\4f9db2b4afaf7125141e8ad3e10505240fac84
+[FILE] .git\objects\96\9da90a9b1ccb513212aab5c80d3691d37b022f
+[FILE] .git\objects\96\cebdd2e32e0ac547512a71b827893edbf661df
+[DIR]  .git\objects\97
+[FILE] .git\objects\97\15c6bb668b34e3e6daa69caba8e6a1943e9d11
+[DIR]  .git\objects\98
+[FILE] .git\objects\98\2935dd027a92371e3eb59242e30ffb33b0114e
+[FILE] .git\objects\98\2ece7132191f6cf5462949e790babfc917374b
+[FILE] .git\objects\98\80c7cad36c5fd3107edc26007fc8641e2c660c
+[DIR]  .git\objects\99
+[FILE] .git\objects\99\13ed731a7839ea8462d8bde54e953423611ebc
+[DIR]  .git\objects\9b
+[FILE] .git\objects\9b\9cac50fec0b1c5f4b8e676dae0f8ceb5fda857
+[FILE] .git\objects\9b\db5a114be06dbd67c72843e381cab23bbe420b
+[DIR]  .git\objects\9c
+[FILE] .git\objects\9c\0527c834c3a88e415a2075dfeb3d15d33fc9ba
+[FILE] .git\objects\9c\973a6c7297b54270dac0f3ca6bbb3eecd67e3f
+[DIR]  .git\objects\9d
+[FILE] .git\objects\9d\50c7b7999a6fec834ae4079a1c63ab8b6a6a26
+[FILE] .git\objects\9d\735015a11b61053b1aad0d904127280bd68504
+[FILE] .git\objects\9d\83ba96c399bb389c655028ca48d5543d3f0e01
+[DIR]  .git\objects\9e
+[FILE] .git\objects\9e\3c81d551e87622b8c9512b7d9ede5fedabd9f0
+[FILE] .git\objects\9e\c6b760f9689a71c5a516a9928aeb5446e153a4
+[DIR]  .git\objects\a0
+[FILE] .git\objects\a0\af196690737f118b5ab321ca0307c1d44d4730
+[DIR]  .git\objects\a1
+[FILE] .git\objects\a1\4bd8ff14aff5cd577d76985bcd4e3c197bd7f9
+[FILE] .git\objects\a1\c6b3911cd9d54c05875e1aa0d121132019fe9a
+[DIR]  .git\objects\a3
+[FILE] .git\objects\a3\602a73b4989f4106af1c7a9e58173e755adea5
+[FILE] .git\objects\a3\6f80f09ce6e18a7143810d0da8cd0fdd5941a0
+[FILE] .git\objects\a3\e322750fd98c96aa27b2ba2b0cd8498290df42
+[DIR]  .git\objects\a4
+[FILE] .git\objects\a4\0670c864ab12cbd76df8481f39c435371eff2c
+[DIR]  .git\objects\a6
+[FILE] .git\objects\a6\482b853d40aab57c96a0ae1c7424f33c8a0e6e
+[FILE] .git\objects\a6\53deec0973528e4bb3479e914d0676fe2c1270
+[DIR]  .git\objects\a7
+[FILE] .git\objects\a7\32cc36a1e55ce70f03e4987d4f70fb046aba63
+[FILE] .git\objects\a7\659900f88b1bbd6806c054b9381a75738b1de2
+[FILE] .git\objects\a7\f029de5f0a2786146dfcbbdb1bdad21dc574b2
+[DIR]  .git\objects\a8
+[FILE] .git\objects\a8\f90c6ed88ac2e3e85ea4913ad8106b4e3846f8
+[DIR]  .git\objects\a9
+[FILE] .git\objects\a9\81eeeb245a5f67418892fd6cee03d15b4006e4
+[DIR]  .git\objects\aa
+[FILE] .git\objects\aa\34bc7f9ea4632e890528ecc440bdb743b65fa2
+[DIR]  .git\objects\ac
+[FILE] .git\objects\ac\6a9539e870c7322bffdafe803a1301e3d92fe6
+[FILE] .git\objects\ac\c52b2f4637968617ccf9a37c159ae77b645195
+[FILE] .git\objects\ac\faf0638f17fb55b44e2f385d38ab789537c3b0
+[DIR]  .git\objects\ad
+[FILE] .git\objects\ad\0d686f6afc55212131aa1f117feff1e7dc29b2
+[FILE] .git\objects\ad\86aa60c1d576b71ac7312532c21a904239890c
+[FILE] .git\objects\ad\968ffae8150c04686a026925e4985c2c2011e8
+[FILE] .git\objects\ad\d5bd348c8f12a7e6f43e616793525cb1f70049
+[FILE] .git\objects\ad\e3421a99062647c0ab1bf6251e271f8e8856b2
+[FILE] .git\objects\ad\f5cc7f3f961638a89bd6689406fe1ed56d13f1
+[DIR]  .git\objects\ae
+[FILE] .git\objects\ae\947a147ee457fd49d807b805adfffd550df453
+[DIR]  .git\objects\af
+[FILE] .git\objects\af\25370b797e74ba8b1056b8a624b1e028a41010
+[FILE] .git\objects\af\b6696d9d3e13bb5c2269c79c8512b623731b1c
+[DIR]  .git\objects\b0
+[FILE] .git\objects\b0\fa5c8efa6ee48cd386fac71d3333533990d404
+[DIR]  .git\objects\b1
+[FILE] .git\objects\b1\d3897d93d4a5db0eb304dfa27111077d0e07b3
+[DIR]  .git\objects\b4
+[FILE] .git\objects\b4\79a34359dcac30f545b0a287dca2cd851805ad
+[DIR]  .git\objects\b6
+[FILE] .git\objects\b6\37a89972df46e81b3b773dc3a6ab9a88de5d80
+[FILE] .git\objects\b6\7048b5a075af29cced71b09bb61b097af79754
+[FILE] .git\objects\b6\83010e0226164a797dd0e7f64d177de71e7c15
+[FILE] .git\objects\b6\df5855b3572f197230ab1ef212902d4b60f14d
+[DIR]  .git\objects\b7
+[FILE] .git\objects\b7\7deb3536193e826a86b780452d9e7923e79ec2
+[DIR]  .git\objects\b8
+[FILE] .git\objects\b8\7a08a6c7452e75ac60d28dfb470b1f9a89f270
+[FILE] .git\objects\b8\d6247750313c1c16a49dce145c2a6c6de74cfc
+[DIR]  .git\objects\b9
+[FILE] .git\objects\b9\5c3bcb16f003360db861f81ad3f70b882f32d5
+[FILE] .git\objects\b9\f5ca81384049ef1f093712c0d3fd35858bc173
+[DIR]  .git\objects\bb
+[FILE] .git\objects\bb\10c032c00cfc5693881532920b78ae91b78fba
+[DIR]  .git\objects\bc
+[FILE] .git\objects\bc\eb9b3a5bad84af757fc5d7a1c1212d5e3141a5
+[DIR]  .git\objects\bd
+[FILE] .git\objects\bd\5288c1f3f506bfb962b5c46aaccbd421017309
+[DIR]  .git\objects\bf
+[FILE] .git\objects\bf\874fc4fd5de02a129d84546f4facc6e5f67b3d
+[DIR]  .git\objects\c1
+[FILE] .git\objects\c1\c06b761ea97d14f62e5bfa289260755a9431bf
+[FILE] .git\objects\c1\e095ac1b1d662dbaa0d5dba34951505335f688
+[DIR]  .git\objects\c2
+[FILE] .git\objects\c2\2486bf3cdbc222e5209743cf292cc9ca626361
+[FILE] .git\objects\c2\4faa3238e432f3b249cbe2ab1b349619a538c2
+[DIR]  .git\objects\c3
+[FILE] .git\objects\c3\b2101fd3f9248ec0f96b135ac94b8e3de43d80
+[FILE] .git\objects\c3\c3c34c7bdd47ba5f3f8f7114007b6613c9c6ca
+[DIR]  .git\objects\c4
+[FILE] .git\objects\c4\51f41a9fcc153f17119f9ec7d55e45e35c7ed1
+[DIR]  .git\objects\c5
+[FILE] .git\objects\c5\157ff0e89f5fe8a72cb2c47f6eebecd1fca666
+[FILE] .git\objects\c5\f858cbdf630b068f1461dfe5e0142bd40cca22
+[DIR]  .git\objects\c6
+[FILE] .git\objects\c6\34d099a6f871d776a2c370ba055c3461ad3764
+[FILE] .git\objects\c6\7ca1c03a70315f9fdec6ce644ab98a8e0cea7c
+[FILE] .git\objects\c6\814a897f968a94dc72bd24f7131de81649d356
+[FILE] .git\objects\c6\f7aeba01ef79613ee90c19cf31576636fcc852
+[DIR]  .git\objects\c7
+[FILE] .git\objects\c7\7a47269d8b0c272cfa3a18595673582a917bd4
+[DIR]  .git\objects\c8
+[FILE] .git\objects\c8\6c7ea9cadc279d7862ce839ab5b47533913f9a
+[DIR]  .git\objects\c9
+[FILE] .git\objects\c9\00195c348e49842aae3cc74df5ef8c877b9004
+[FILE] .git\objects\c9\719455ec55c6bed6e6ec441eecc9eee082a89e
+[FILE] .git\objects\c9\d3aad452291d58f4053703bc3fafe80b45c078
+[DIR]  .git\objects\ca
+[FILE] .git\objects\ca\0b5045a0819eda91d2448ee8b28c6805231a2a
+[FILE] .git\objects\ca\6c13fddf0fce157c87c7ce7c0ec97924c59ded
+[DIR]  .git\objects\cb
+[FILE] .git\objects\cb\8c26fd47cb74b96911776027f9627cc8a576b8
+[DIR]  .git\objects\cc
+[FILE] .git\objects\cc\2dbd10b71017c7531615000bfc67558f51c907
+[DIR]  .git\objects\cd
+[FILE] .git\objects\cd\1937c4ea6bee3920f171761e39a1141d8bd626
+[FILE] .git\objects\cd\1ef2e3d2b43d76409bc7f9fcb278ddb1a2898e
+[FILE] .git\objects\cd\eb76e2234575b798ac07e3a334bd3c57bc7e37
+[DIR]  .git\objects\ce
+[FILE] .git\objects\ce\8bb8093fdf9b9fb97a50b4b92919bf9098103d
+[DIR]  .git\objects\cf
+[FILE] .git\objects\cf\18e6c820f991726e4e10ec4fb2a61eb4c3abd0
+[FILE] .git\objects\cf\3510110a132be2b636ae87799c9b57f75e2ed0
+[FILE] .git\objects\cf\bbf640344f1650ead36ff553f3f89c8ba67773
+[DIR]  .git\objects\d0
+[FILE] .git\objects\d0\2abfd2b7c50491d6e6b95124a675a40863faac
+[DIR]  .git\objects\d1
+[FILE] .git\objects\d1\097a251d381209ec81cf4fa66db9da6c17494c
+[FILE] .git\objects\d1\603187ab4182773b5ba5161b59cebd93c7bbaa
+[DIR]  .git\objects\d6
+[FILE] .git\objects\d6\1da4bc41c10940d776758d895e5c0b677a1181
+[FILE] .git\objects\d6\766e1b8293daa37a270f03d06d8d50db4d2ff6
+[DIR]  .git\objects\d7
+[FILE] .git\objects\d7\937b811f4f3abed164c1e26c48e5c9495adecd
+[FILE] .git\objects\d7\b8b098715217755d834e5e2313b6f9abe5f6e2
+[DIR]  .git\objects\da
+[FILE] .git\objects\da\190002986193f98d6952af3e09d5632d076601
+[FILE] .git\objects\da\b69b4cc46a3c1f6e9aa5eb181a377563cab3cb
+[DIR]  .git\objects\db
+[FILE] .git\objects\db\0e9fd3da439d4325e094984f79c21388039719
+[FILE] .git\objects\db\27b70aac564e9ebac448eef4e8eb5bdbd41ed5
+[FILE] .git\objects\db\46d5b3c10a57c47511a5748f9d61d337387b2b
+[DIR]  .git\objects\dc
+[FILE] .git\objects\dc\5bf038db68f06cec7e2e94db737496156d506e
+[DIR]  .git\objects\dd
+[FILE] .git\objects\dd\3b357b143fe9f854add3719c80062203ef7bbb
+[FILE] .git\objects\dd\7d072f6e2b6ea2045da3efe1ccee60d2f4cf0a
+[FILE] .git\objects\dd\ce82013357706d1c941c94efa06fb45f51e7d8
+[DIR]  .git\objects\de
+[FILE] .git\objects\de\a65f52dbf1cf281b36736a12c5331d07270bf6
+[DIR]  .git\objects\df
+[FILE] .git\objects\df\d85c5af78993e0f7a9fe38592d909a7feb0246
+[DIR]  .git\objects\e0
+[FILE] .git\objects\e0\93710c2c61e9795837e0e34090abd379d3b059
+[DIR]  .git\objects\e1
+[FILE] .git\objects\e1\6b975e10dcb46339c713a585677a511e4dbfae
+[FILE] .git\objects\e1\b833370b0dc6407344004dc39177276cc4a1ff
+[FILE] .git\objects\e1\e375a6199b501f5181a60385b30d07918906c7
+[DIR]  .git\objects\e2
+[FILE] .git\objects\e2\39ebff11b58c0f13cd412455769bf0b26f56bb
+[DIR]  .git\objects\e3
+[FILE] .git\objects\e3\9b383496142da3fa56e72fbc7c93f0f2b37a87
+[FILE] .git\objects\e3\f59b7aa991dda865c7e2b2ffcbbc6bb230cb98
+[DIR]  .git\objects\e4
+[FILE] .git\objects\e4\d715e2c7c3d19a725ffa8d9312912bee74b74b
+[DIR]  .git\objects\e5
+[FILE] .git\objects\e5\1ad27807e04d899cc5be1b113c88622ad422b2
+[FILE] .git\objects\e5\5b07ef5d679b87be06cf57860a74806de259c2
+[DIR]  .git\objects\e6
+[FILE] .git\objects\e6\385d5e58f0e458ebeb3cddb687c89188229ff9
+[DIR]  .git\objects\e8
+[FILE] .git\objects\e8\becc87d8909d1d933879c4df4cb97c2bd37790
+[FILE] .git\objects\e8\f10d371f3ec804e650a263ebd092977bc50c32
+[DIR]  .git\objects\e9
+[FILE] .git\objects\e9\5332e36b12c728244a656f489f1fe04f5cedb1
+[FILE] .git\objects\e9\8ae5df734e01f9f4cec86aa1796aac8d6c19a7
+[FILE] .git\objects\e9\94f4befee48de983707e4fa122927ff0259b99
+[DIR]  .git\objects\ea
+[FILE] .git\objects\ea\1c50098858fdecf2ef180afde0a41b1f2ba3ac
+[FILE] .git\objects\ea\e6e7717b4516ec69a824d7c17e7673d6f7dde6
+[DIR]  .git\objects\ec
+[FILE] .git\objects\ec\d884886ab4a061cc1dddeb77f016d45c22f25d
+[DIR]  .git\objects\ed
+[FILE] .git\objects\ed\3defeabf675a0bc2b14e4ce6b0d57abf188ea5
+[FILE] .git\objects\ed\d82ad6d39301e18c59f81c55b1918aa28f6955
+[FILE] .git\objects\ed\f875c139f8d074b883ee277281b53d33288c9a
+[DIR]  .git\objects\ee
+[FILE] .git\objects\ee\5eba5e0dd45822cb291193f4e8eea71decb3d7
+[FILE] .git\objects\ee\aa8167cca7a311d74c286490ffbe8662883ab2
+[DIR]  .git\objects\ef
+[FILE] .git\objects\ef\4fc683f70bcedcc38f2bfeffd8d78e46c73dde
+[FILE] .git\objects\ef\f628cf10282def2e45742999fab77f32239de0
+[DIR]  .git\objects\f0
+[FILE] .git\objects\f0\38bb543fa213ee572d07873557e3d012a9256b
+[FILE] .git\objects\f0\740fcba5d180ca5e4a9d6d1079f34b41a9a26b
+[FILE] .git\objects\f0\d49a26df4bc00dde00563516bfac0027891cdd
+[DIR]  .git\objects\f1
+[FILE] .git\objects\f1\0290f73033ee0e2dccf3a8e8b6c76179cb604c
+[FILE] .git\objects\f1\216df98ca7faa605e318ebe0921b8d478c96cf
+[FILE] .git\objects\f1\3dc610bdf824b814e664f91c0db9ad5dd98017
+[FILE] .git\objects\f1\e9d5ec2b245947fe07487c57c00d60ac841934
+[DIR]  .git\objects\f3
+[FILE] .git\objects\f3\79f33550c14a221891391a650b2f28bc905a19
+[FILE] .git\objects\f3\9b0cbfaff88620e68400eee99ab67796786fa4
+[FILE] .git\objects\f3\fdf947928249ef5481665d8c2a5244b1b1ef1d
+[DIR]  .git\objects\f4
+[FILE] .git\objects\f4\95c95e006c9a545ed053d82603e9ff5d545265
+[DIR]  .git\objects\f5
+[FILE] .git\objects\f5\6391992e8fd83626fd874813a13c825b6d5c29
+[DIR]  .git\objects\f6
+[FILE] .git\objects\f6\401870b834d3d3aefd213f77ed446330090200
+[FILE] .git\objects\f6\6d341d55657337709a7d6dfd1be47b49621a5a
+[FILE] .git\objects\f6\b959553dd060c7cd2bb06a4559433c9cded56a
+[DIR]  .git\objects\f7
+[FILE] .git\objects\f7\8a6ccdcbb6d20fdff566d337d37b87c2ab788a
+[FILE] .git\objects\f7\a4e0bef7a05833ff6eec39157eca70f741f0eb
+[DIR]  .git\objects\f9
+[FILE] .git\objects\f9\235588b382aefb0cf4b76d1e709acd88ae4cb1
+[FILE] .git\objects\f9\e64c7d74c8bf75081b706e351591dba4b7a296
+[DIR]  .git\objects\fc
+[FILE] .git\objects\fc\7632f9cea8ce3ac56dc65eae1cfcb8baec7834
+[FILE] .git\objects\fc\ce75658fa499c7e06871e049b6d77eb055300c
+[DIR]  .git\objects\fd
+[FILE] .git\objects\fd\001b0b5b311bc5ef7e7cce2ff121d3ff6b6308
+[FILE] .git\objects\fd\610cc1756bf471e7a82127a0166daa129fe8b9
+[DIR]  .git\objects\fe
+[FILE] .git\objects\fe\e20857bf7eaab2330ecbeb8ae2d5cb7339a49f
+[FILE] .git\objects\fe\fe8d123f132891d9c5f2f9dd913040059cf379
+[DIR]  .git\objects\ff
+[FILE] .git\objects\ff\1cdd0fd985765754399d015d827bbfe73e57cc
+[FILE] .git\objects\ff\fe143d40fcccb8c08a266031e259d3d430faa2
+[DIR]  .git\objects\info
+[DIR]  .git\objects\pack
+[FILE] .git\objects\pack\pack-1b4229c66203626166cb8fffd9257ea7ce487183.idx
+[FILE] .git\objects\pack\pack-1b4229c66203626166cb8fffd9257ea7ce487183.pack
+[FILE] .git\objects\pack\pack-1b4229c66203626166cb8fffd9257ea7ce487183.rev
+[FILE] .git\ORIG_HEAD
+[FILE] .git\packed-refs
+[DIR]  .git\refs
+[DIR]  .git\refs\heads
+[FILE] .git\refs\heads\main
+[DIR]  .git\refs\remotes
+[DIR]  .git\refs\remotes\origin
+[FILE] .git\refs\remotes\origin\HEAD
+[FILE] .git\refs\remotes\origin\main
+[DIR]  .git\refs\tags
+[DIR]  .github
+[DIR]  .github\workflows
+[FILE] .github\workflows\azure-static-web-apps-gray-mud-001708003.yml
+[DIR]  .ralfai
+[FILE] .ralfai\config.yaml
+[FILE] .ralfai\session.md
+[DIR]  docs
+[FILE] docs\README.md
+[FILE] PROMPTS.md
+[FILE] README.md
+[DIR]  src
+[DIR]  src\C64
+[FILE] src\C64\index.html
+[DIR]  src\Comics
+[FILE] src\comics.html
+[DIR]  src\Comics\BlakeMortimer
+[FILE] src\Comics\BlakeMortimer\blake-mortimer.html
+[FILE] src\Comics\BlakeMortimer\i-sarcofagi-del-sesto-continente-1.html
+[FILE] src\Comics\BlakeMortimer\i-sarcofagi-del-sesto-continente-2.html
+[FILE] src\Comics\BlakeMortimer\il-bastone-di-plutarco.html
+[FILE] src\Comics\BlakeMortimer\il-caso-del-collier.html
+[FILE] src\Comics\BlakeMortimer\il-caso-francis-blake.html
+[FILE] src\Comics\BlakeMortimer\il-giuramento-dei-cinque-lord.html
+[FILE] src\Comics\BlakeMortimer\il-marchio-giallo.html
+[FILE] src\Comics\BlakeMortimer\il-mistero-della-grande-piramide-1.html
+[FILE] src\Comics\BlakeMortimer\il-mistero-della-grande-piramide-2.html
+[FILE] src\Comics\BlakeMortimer\il-santuario-di-gondwana.html
+[FILE] src\Comics\BlakeMortimer\il-segreto-dell-espadon-1.html
+[FILE] src\Comics\BlakeMortimer\il-segreto-dell-espadon-2.html
+[FILE] src\Comics\BlakeMortimer\il-segreto-dell-espadon-3.html
+[FILE] src\Comics\BlakeMortimer\il-testamento-di-william-s.html
+[FILE] src\Comics\BlakeMortimer\la-macchinazione-voronov.html
+[FILE] src\Comics\BlakeMortimer\la-maledizione-dei-trenta-denari-1.html
+[FILE] src\Comics\BlakeMortimer\la-maledizione-dei-trenta-denari-2.html
+[FILE] src\Comics\BlakeMortimer\la-minaccia-atlantidea.html
+[FILE] src\Comics\BlakeMortimer\la-trappola-diabolica.html
+[FILE] src\Comics\BlakeMortimer\la-valle-degli-immortali-1.html
+[FILE] src\Comics\BlakeMortimer\la-valle-degli-immortali-2.html
+[FILE] src\Comics\BlakeMortimer\larte-della-guerra.html
+[FILE] src\Comics\BlakeMortimer\le-tre-formule-del-professor-sato-1.html
+[FILE] src\Comics\BlakeMortimer\le-tre-formule-del-professor-sato-2.html
+[FILE] src\Comics\BlakeMortimer\lenigma-di-atlantide.html
+[FILE] src\Comics\BlakeMortimer\lo-strano-appuntamento.html
+[FILE] src\Comics\BlakeMortimer\londa-septimus.html
+[FILE] src\Comics\BlakeMortimer\lultimo-espadon.html
+[FILE] src\Comics\BlakeMortimer\lurlo-del-moloch.html
+[FILE] src\Comics\BlakeMortimer\otto-ore-a-berlino.html
+[FILE] src\Comics\BlakeMortimer\sos-meteore.html
+[DIR]  src\Comics\GhostInTheShell
+[FILE] src\Comics\GhostInTheShell\ghost-in-the-shell.html
+[FILE] src\Comics\GhostInTheShell\gits-arise-alternative-architecture.html
+[FILE] src\Comics\GhostInTheShell\gits-ghost-in-the-shell-1-5.html
+[FILE] src\Comics\GhostInTheShell\gits-ghost-in-the-shell-1995.html
+[FILE] src\Comics\GhostInTheShell\gits-ghost-in-the-shell-2-0.html
+[FILE] src\Comics\GhostInTheShell\gits-ghost-in-the-shell-2-innocence.html
+[FILE] src\Comics\GhostInTheShell\gits-ghost-in-the-shell-2.html
+[FILE] src\Comics\GhostInTheShell\gits-ghost-in-the-shell-2017.html
+[FILE] src\Comics\GhostInTheShell\gits-ghost-in-the-shell-2026.html
+[FILE] src\Comics\GhostInTheShell\gits-ghost-in-the-shell-arise.html
+[FILE] src\Comics\GhostInTheShell\gits-ghost-in-the-shell-manga.html
+[FILE] src\Comics\GhostInTheShell\gits-ghost-in-the-shell-new-movie.html
+[FILE] src\Comics\GhostInTheShell\gits-sac-2045-film.html
+[FILE] src\Comics\GhostInTheShell\gits-sac-2045.html
+[FILE] src\Comics\GhostInTheShell\gits-solid-state-society.html
+[FILE] src\Comics\GhostInTheShell\gits-stand-alone-complex-2nd-gig.html
+[FILE] src\Comics\GhostInTheShell\gits-stand-alone-complex.html
+[FILE] src\Comics\index.html
+[DIR]  src\Comics\MasamuneShirow
+[FILE] src\Comics\MasamuneShirow\masamune-shirow.html
+[FILE] src\Comics\MasamuneShirow\shirow-appleseed.html
+[FILE] src\Comics\MasamuneShirow\shirow-black-magic-m66.html
+[FILE] src\Comics\MasamuneShirow\shirow-black-magic.html
+[FILE] src\Comics\MasamuneShirow\shirow-dominion-conflict-one.html
+[FILE] src\Comics\MasamuneShirow\shirow-dominion.html
+[FILE] src\Comics\MasamuneShirow\shirow-ghost-in-the-shell-1-5.html
+[FILE] src\Comics\MasamuneShirow\shirow-ghost-in-the-shell-2.html
+[FILE] src\Comics\MasamuneShirow\shirow-ghost-in-the-shell-manga.html
+[FILE] src\Comics\MasamuneShirow\shirow-orion.html
+[FILE] src\commodore64.html
+[FILE] src\corsi.html
+[DIR]  src\Courses
+[FILE] src\Courses\index.html
+[FILE] src\Courses\mit-deep-learning.html
+[FILE] src\Courses\mit-linear-algebra.html
+[FILE] src\Courses\nuclear-engineering.html
+[FILE] src\Courses\power-electronics.html
+[FILE] src\Courses\quantum-physics-2016.html
+[FILE] src\Courses\quantum-physics.html
+[FILE] src\Courses\stanford-cme295.html
+[FILE] src\Courses\yale-fundamentals-physics-ii.html
+[FILE] src\Courses\yale-fundamentals-physics.html
+[DIR]  src\EmbeddedElectronics
+[FILE] src\EmbeddedElectronics\index.html
+[DIR]  src\EmbeddedElectronics\Platforms
+[FILE] src\EmbeddedElectronics\Platforms\arduino.html
+[FILE] src\EmbeddedElectronics\Platforms\esp32.html
+[FILE] src\EmbeddedElectronics\Platforms\nanoframework.html
+[FILE] src\EmbeddedElectronics\Platforms\opta.html
+[FILE] src\EmbeddedElectronics\Platforms\raspberry-pi.html
+[FILE] src\EmbeddedElectronics\Platforms\rp2040-rp2350.html
+[DIR]  src\EmbeddedElectronics\Products
+[FILE] src\EmbeddedElectronics\Products\shelly.html
+[FILE] src\EmbeddedElectronics\Products\tapo.html
+[FILE] src\EmbeddedElectronics\Products\tenda.html
+[FILE] src\EmbeddedElectronics\Products\tp-link.html
+[FILE] src\EmbeddedElectronics\Products\tuya.html
+[FILE] src\eventi.html
+[DIR]  src\Films
+[FILE] src\Films\index.html
+[DIR]  src\Films\Movies
+[FILE] src\Films\Movies\apollo-13.html
+[FILE] src\Films\Movies\blade-runner.html
+[FILE] src\Films\Movies\cannonball-run.html
+[FILE] src\Films\Movies\gumball-rally.html
+[FILE] src\Films\Movies\war-games.html
+[DIR]  src\Films\StarTrek
+[FILE] src\Films\StarTrek\index.html
+[FILE] src\fumetti.html
+[DIR]  src\Games
+[FILE] src\Games\bump-n-jump.html
+[FILE] src\Games\c64-emulator.html
+[FILE] src\Games\captured.html
+[FILE] src\Games\commodore-64.html
+[FILE] src\Games\defender.html
+[FILE] src\Games\elite.html
+[FILE] src\Games\f-zero.html
+[FILE] src\Games\galaga.html
+[FILE] src\Games\hero.html
+[FILE] src\Games\impossible-mission-2.html
+[FILE] src\Games\impossible-mission-3.html
+[FILE] src\Games\impossible-mission.html
+[FILE] src\Games\index.html
+[FILE] src\Games\lazy-jones.html
+[FILE] src\Games\le-mans.html
+[FILE] src\Games\lode-runner.html
+[FILE] src\Games\maniac-mansion.html
+[FILE] src\Games\mario-bros.html
+[FILE] src\Games\minecraft.html
+[FILE] src\Games\neuromancer.html
+[FILE] src\Games\outrun.html
+[FILE] src\Games\pac-man.html
+[FILE] src\Games\pong.html
+[FILE] src\Games\rally-x.html
+[FILE] src\Games\snake.html
+[FILE] src\Games\sokoban.html
+[FILE] src\Games\tetris.html
+[FILE] src\Games\thrust.html
+[FILE] src\Games\zak-mckracken.html
+[FILE] src\index.html
+[DIR]  src\IoT
+[FILE] src\iot.html
+[FILE] src\IoT\anomaly-detection.html
+[FILE] src\IoT\azure-event-grid.html
+[FILE] src\IoT\azure-iot-hub.html
+[FILE] src\IoT\azure-iot-operations.html
+[FILE] src\IoT\fabric-iq.html
+[FILE] src\IoT\index.html
+[FILE] src\IoT\isa-95.html
+[FILE] src\IoT\iso-22400.html
+[FILE] src\IoT\json-structure.html
+[FILE] src\IoT\microsoft-fabric.html
+[FILE] src\IoT\mqtt.html
+[FILE] src\IoT\ontologia.html
+[FILE] src\IoT\opc-ua.html
+[FILE] src\IoT\siemens-s7.html
+[FILE] src\IoT\time-series.html
+[FILE] src\IoT\unified-namespace.html
+[DIR]  src\js
+[FILE] src\js\ActiveProjects.js
+[FILE] src\js\BlakeMortimerCatalog.js
+[FILE] src\js\BlogFeed.js
+[FILE] src\js\C64Games.js
+[FILE] src\js\C64Neuromancer.js
+[FILE] src\js\ComicVolumeDetail.js
+[FILE] src\js\CourseCatalog.js
+[FILE] src\js\CourseLibrary.js
+[FILE] src\js\EmbeddedTopicPage.js
+[FILE] src\js\EventSchedule.js
+[FILE] src\js\FilmPage.js
+[FILE] src\js\IndustrialIoTTopicPage.js
+[FILE] src\js\IoTTopicPage.js
+[FILE] src\js\JSONStructureTopic.js
+[FILE] src\js\main.js
+[FILE] src\js\MitLectureCourse.js
+[FILE] src\js\NuclearEngineeringCourse.js
+[FILE] src\js\PhilosophyTopicPage.js
+[FILE] src\js\PowerElectronicsCourse.js
+[FILE] src\js\QuantumCourse.js
+[FILE] src\js\QuantumCourse2016.js
+[FILE] src\js\ShirowUniverse.js
+[FILE] src\js\ShirowWorkDetail.js
+[FILE] src\js\SiteChrome.js
+[FILE] src\js\StanfordCme295Course.js
+[FILE] src\js\StarTrekGuide.js
+[FILE] src\js\YalePhysicsCourse.js
+[FILE] src\js\YouTubePlaylistCourse.js
+[DIR]  src\OrbitaVintage
+[FILE] src\OrbitaVintage\index.html
+[DIR]  src\Philosophy
+[DIR]  src\Philosophy\Foundations
+[FILE] src\Philosophy\Foundations\aristotele.html
+[FILE] src\Philosophy\Foundations\ente.html
+[FILE] src\Philosophy\Foundations\metafore.html
+[FILE] src\Philosophy\index.html
+[DIR]  src\Philosophy\Software
+[FILE] src\Philosophy\Software\domain-driven-design.html
+[FILE] src\Philosophy\Software\domain.html
+[FILE] src\Philosophy\Software\espressivita-linguaggi.html
+[FILE] src\Philosophy\Software\object-orientation.html
+[FILE] src\profilo.html
+[FILE] src\progetti.html
+[FILE] src\videogiochi.html
+
+---
+
+### TOOL — FileSystem.ReadFile — 16:27:07
+
+args: relativePath=src/js/ActiveProjects.js
+result: export class ActiveProjects {
+  constructor() {
+    this.root = document.querySelector('[data-active-projects]');
+    if (!this.root) return;
+    this.list = this.root.querySelector('[data-project-list]');
+    this.status = this.root.querySelector('[data-project-status]');
+    this.projects = this.catalog();
+  }
+
+  init() {
+    if (!this.root) return;
+    this.render();
+    this.refreshFromGitHub();
+  }
+
+  catalog() {
+    return [
+      { repo:'marcoparenzan.it', name:'marcoparenzan.it', area:'Personal web', language:'HTML', description:'Il codice sorgente di questo sito personale: blog, identità, corsi, fumetti, videogiochi e progetti.', accent:'lime' },
+      { repo:'orbitavintage', name:'Orbita Vintage', area:'Culture / Web', language:'JavaScript', description:'Trasmissioni dal futuro passato: B-movie, invasioni, esplorazioni spaziali e futuri impossibili raccolti da YouTube.', accent:'violet', website:'https://www.orbitavintage.it' },
+      { repo:'RalfAI', name:'RalfAI', area:'AI / Developer tools', language:'C#', description:'Un agente autonomo da riga di comando per sviluppare applicazioni e svolgere attività di coding.', accent:'azure' },
+      { repo:'PySharp', name:'PySharp', area:'Runtime / .NET', language:'C#', description:'Interprete Python 3.x scritto da zero in C# e .NET 10, incorporabile come libreria senza runtime CPython nativo.', accent:'lime', website:'https://www.pysharp.it/' },
+      { repo:'TheIoTThing', name:'TheIoTThing', area:'IoT / Orchestration', language:'C#', description:'Orchestratore di servizi a plugin con host Blazor, API HTTP e flussi dataflow visuali configurabili in YAML.', accent:'azure' },
+      { repo:'TheMESThing', name:'TheMESThing', area:'Industry / MES', language:'C#', description:'Piattaforma MES su .NET 10 con Azure IoT Hub, produzione, monitoraggio macchine, OEE/KPI e integrazione Microsoft 365.', accent:'violet' },
+      { repo:'communityactivity', name:'Community Activity', area:'Community / Knowledge', language:'Content', description:'Presentazioni, esempi e materiali degli eventi 1nn0va organizzati a Pordenone, con slide e demo degli speaker.', accent:'lime' },
+      { repo:'BlobBridge', name:'BlobBridge', area:'Data / CLI', language:'C#', description:'CLI per esportare dati SQL Server e PostgreSQL verso Azure Storage, Data Lake, Event Hubs, Service Bus e RabbitMQ.', accent:'azure' }
+    ].map(project => ({ ...project, url:`https://github.com/marcoparenzan/${project.repo}` }));
+  }
+
+  escape(value) {
+    const node = document.createElement('span');
+    node.textContent = value ?? '';
+    return node.innerHTML;
+  }
+
+  color(accent, type='text') {
+    const colors = { lime:'lime', azure:'azure', violet:'violet' };
+    return `${type}-${colors[accent] || 'lime'}`;
+  }
+
+  render() {
+    this.list.innerHTML = this.projects.map((project, index) => {
+      const updated = project.updatedAt ? new Intl.DateTimeFormat('it-IT', {day:'2-digit',month:'short',year:'numeric'}).format(new Date(project.updatedAt)) : 'Dati locali';
+      const description = project.apiDescription || project.description;
+      return `<article class="group flex min-h-[24rem] flex-col border border-white/15 p-7 transition hover:border-${project.accent}"><div class="flex items-start justify-between gap-4"><div><p class="font-mono text-[10px] uppercase tracking-[.25em] text-${project.accent}">${this.escape(project.area)}</p><h3 class="mt-3 text-3xl font-semibold tracking-tight">${this.escape(project.name)}</h3></div><span class="font-mono text-xs text-paper/20">${String(index + 1).padStart(2,'0')}</span></div><p class="mt-6 flex-1 text-lg leading-relaxed text-paper/55">${this.escape(description)}</p><div class="mt-8 flex flex-wrap gap-2 font-mono text-[10px] uppercase tracking-widest"><span class="border border-white/15 px-3 py-2">${this.escape(project.language || 'N/D')}</span>${project.license ? `<span class="border border-white/15 px-3 py-2">${this.escape(project.license)}</span>` : ''}<span class="border border-white/15 px-3 py-2 text-paper/45">Agg. ${updated}</span></div><div class="mt-7 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-5 font-mono text-[10px] uppercase tracking-widest"><a href="${project.url}" target="_blank" rel="noopener noreferrer" class="text-${project.accent} hover:text-white">Repository GitHub ↗</a>${project.website ? `<a href="${project.website}" target="_blank" rel="noopener noreferrer" class="text-paper/45 hover:text-white">Sito ↗</a>` : ''}</div></article>`;
+    }).join('');
+  }
+
+  async refreshFromGitHub() {
+    const results = await Promise.allSettled(this.projects.map(async project => {
+      const response = await fetch(`https://api.github.com/repos/marcoparenzan/${project.repo}`, { headers:{ Accept:'application/vnd.github+json' } });
+      if (!response.ok) throw new Error(String(response.status));
+      const data = await response.json();
+      project.apiDescription = data.description;
+      project.language = data.language || project.language;
+      project.updatedAt = data.pushed_at || data.updated_at;
+      project.license = data.license?.spdx_id;
+      project.website = data.homepage || project.website;
+      project.url = data.html_url;
+      return project;
+    }));
+    const loaded = results.filter(result => result.status === 'fulfilled').length;
+    this.render();
+    this.status.textContent = loaded === this.projects.length ? 'Dati GitHub aggiornati in tempo reale' : `Dati GitHub: ${loaded}/${this.projects.length} repository aggiornati`;
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 16:27:07
+
+args: relativePath=src/progetti.html
+result: <!doctype html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="I progetti software attivi di Marco Parenzan: AI, IoT, MES, developer tools, community e web."><title>Progetti attivi — Marco Parenzan</title><script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={theme:{extend:{colors:{ink:'#080b0f',paper:'#eef0e9',lime:'#c6ff4a',azure:'#5db7ff',violet:'#9b87f5'},fontFamily:{sans:['Inter','system-ui','sans-serif'],mono:['ui-monospace','monospace']}}}}</script><style>.grid-bg{background-image:linear-gradient(rgba(93,183,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(93,183,255,.04) 1px,transparent 1px);background-size:32px 32px}</style></head><body class="min-h-screen bg-ink text-paper antialiased selection:bg-lime selection:text-ink"><header data-site-header class="sticky top-0 z-50 border-b border-white/10 bg-ink/85 backdrop-blur-xl"></header><main data-active-projects><section class="relative overflow-hidden border-b border-white/10"><div class="grid-bg absolute inset-0"></div><div class="relative mx-auto max-w-7xl px-5 py-24 lg:px-8"><p class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.3em] text-lime"><span class="size-2 animate-pulse rounded-full bg-lime"></span> Build / Learn / Share</p><h1 class="mt-7 max-w-5xl text-6xl font-semibold leading-[.88] tracking-[-.06em] sm:text-8xl">Progetti<br><span class="text-azure">attivi.</span></h1><p class="mt-9 max-w-3xl text-xl leading-relaxed text-paper/60">Software, esperimenti e contenuti che sto costruendo. Dall’IoT industriale agli agenti AI, passando per strumenti dati, community e cultura vintage.</p><div class="mt-10 flex flex-wrap gap-3 font-mono text-xs uppercase tracking-widest"><a href="#repository" class="bg-lime px-6 py-3 font-bold text-ink hover:bg-white">Esplora i repository ↓</a><a href="https://github.com/marcoparenzan" target="_blank" rel="noopener noreferrer" class="border border-white/20 px-6 py-3 hover:border-azure hover:text-azure">Profilo GitHub ↗</a></div></div></section><section class="mx-auto max-w-7xl px-5 py-16 lg:px-8"><div class="grid gap-px bg-white/10 sm:grid-cols-3"><div class="bg-ink p-7"><span class="font-mono text-[10px] uppercase tracking-widest text-paper/35">REPOSITORY</span><strong data-project-count class="mt-3 block text-4xl text-lime">8</strong></div><div class="bg-ink p-7"><span class="font-mono text-[10px] uppercase tracking-widest text-paper/35">FOCUS</span><strong class="mt-3 block text-xl">AI · IoT · Data · Web</strong></div><div class="bg-ink p-7"><span class="font-mono text-[10px] uppercase tracking-widest text-paper/35">STATO</span><strong class="mt-3 flex items-center gap-2 text-xl"><span class="size-2 rounded-full bg-lime"></span> In evoluzione</strong></div></div></section><section id="repository" class="border-y border-white/10 bg-white/[.025]"><div class="mx-auto max-w-7xl px-5 py-16 lg:px-8"><div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-azure">GitHub / Public</p><h2 class="mt-4 text-4xl font-semibold">Cosa sto costruendo.</h2></div><p data-project-status class="font-mono text-[10px] uppercase tracking-widest text-paper/35" aria-live="polite">Aggiornamento dati GitHub…</p></div><div data-project-list class="mt-10 grid gap-5 md:grid-cols-2"></div></div></section><section class="mx-auto max-w-7xl px-5 py-16 lg:px-8"><div class="border-l-2 border-lime pl-6"><p class="font-mono text-xs uppercase tracking-widest text-lime">Open by default</p><p class="mt-4 max-w-3xl text-2xl leading-relaxed text-paper/65">Codice, architetture e documentazione sono parte del processo: i repository raccontano tanto il risultato quanto il percorso.</p></div></section></main><footer data-site-footer></footer><script type="module" src="js/main.js"></script></body></html>
+
+---
+
+### TOOL — FileSystem.ReadFile — 16:27:07
+
+args: relativePath=src/js/main.js
+result: import { SiteChrome } from './SiteChrome.js';
+import { BlogFeed } from './BlogFeed.js';
+import { EventSchedule } from './EventSchedule.js';
+import { CourseLibrary } from './CourseLibrary.js';
+import { CourseCatalog } from './CourseCatalog.js';
+import { QuantumCourse } from './QuantumCourse.js';
+import { QuantumCourse2016 } from './QuantumCourse2016.js';
+import { PowerElectronicsCourse } from './PowerElectronicsCourse.js';
+import { NuclearEngineeringCourse } from './NuclearEngineeringCourse.js';
+import { StanfordCme295Course } from './StanfordCme295Course.js';
+import { YouTubePlaylistCourse } from './YouTubePlaylistCourse.js';
+import { YalePhysicsCourse } from './YalePhysicsCourse.js';
+import { MitLectureCourse } from './MitLectureCourse.js';
+import { BlakeMortimerCatalog } from './BlakeMortimerCatalog.js';
+import { ComicVolumeDetail } from './ComicVolumeDetail.js';
+import { ShirowUniverse } from './ShirowUniverse.js';
+import { ShirowWorkDetail } from './ShirowWorkDetail.js';
+import { C64Games } from './C64Games.js';
+import { C64Neuromancer } from './C64Neuromancer.js';
+import { ActiveProjects } from './ActiveProjects.js';
+import { IoTTopicPage } from './IoTTopicPage.js';
+import { IndustrialIoTTopicPage } from './IndustrialIoTTopicPage.js';
+import { JSONStructureTopic } from './JSONStructureTopic.js';
+import { EmbeddedTopicPage } from './EmbeddedTopicPage.js';
+import { PhilosophyTopicPage } from './PhilosophyTopicPage.js';
+import { FilmPage } from './FilmPage.js';
+import { StarTrekGuide } from './StarTrekGuide.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  new SiteChrome().init();
+  new BlogFeed('#blog-post-list').init();
+  new EventSchedule('#event-list').init();
+  new CourseLibrary().init();
+  new CourseCatalog().init();
+  new QuantumCourse().init();
+  new QuantumCourse2016().init();
+  new PowerElectronicsCourse().init();
+  new NuclearEngineeringCourse().init();
+  new StanfordCme295Course().init();
+  new YouTubePlaylistCourse().init();
+  new YalePhysicsCourse().init();
+  new MitLectureCourse().init();
+  new BlakeMortimerCatalog().init();
+  new ComicVolumeDetail().init();
+  new ShirowUniverse().init();
+  new ShirowWorkDetail().init();
+  new C64Games().init();
+  new C64Neuromancer().init();
+  new ActiveProjects().init();
+  new IoTTopicPage().init();
+  new IndustrialIoTTopicPage().init();
+  new JSONStructureTopic().init();
+  new EmbeddedTopicPage().init();
+  new PhilosophyTopicPage().init();
+  new FilmPage().init();
+  new StarTrekGuide().init();
+});
+
+---
+
+### TOOL — Web.FetchUrl — 16:27:07
+
+args: url=https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments
+result: {"id":1043002662,"node_id":"R_kgDOPir1Jg","name":"IndustrialSimExperiments","full_name":"marcoparenzan/IndustrialSimExperiments","private":false,"owner":{"login":"marcoparenzan","id":76774,"node_id":"MDQ6VXNlcjc2Nzc0","avatar_url":"https://avatars.githubusercontent.com/u/76774?v=4","gravatar_id":"","url":"https://api.github.com/users/marcoparenzan","html_url":"https://github.com/marcoparenzan","followers_url":"https://api.github.com/users/marcoparenzan/followers","following_url":"https://api.github.com/users/marcoparenzan/following{/other_user}","gists_url":"https://api.github.com/users/marcoparenzan/gists{/gist_id}","starred_url":"https://api.github.com/users/marcoparenzan/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/marcoparenzan/subscriptions","organizations_url":"https://api.github.com/users/marcoparenzan/orgs","repos_url":"https://api.github.com/users/marcoparenzan/repos","events_url":"https://api.github.com/users/marcoparenzan/events{/privacy}","received_events_url":"https://api.github.com/users/marcoparenzan/received_events","type":"User","user_view_type":"public","site_admin":false},"html_url":"https://github.com/marcoparenzan/IndustrialSimExperiments","description":"Modular industrial-process simulation platform. A configurable machine module is stepped in real time and exposed over one or more pluggable protocol adapters (OPC UA, MQTT, a live console dashboard), driven by a command-line interface, so simulated processes can be browsed and polled with off-the-shelf industrial tooling.","fork":false,"url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments","forks_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/forks","keys_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/keys{/key_id}","collaborators_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/collaborators{/collaborator}","teams_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/teams","hooks_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/hooks","issue_events_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/issues/events{/number}","events_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/events","assignees_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/assignees{/user}","branches_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/branches{/branch}","tags_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/tags","blobs_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/git/blobs{/sha}","git_tags_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/git/tags{/sha}","git_refs_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/git/refs{/sha}","trees_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/git/trees{/sha}","statuses_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/statuses/{sha}","languages_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/languages","stargazers_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/stargazers","contributors_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/contributors","subscribers_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/subscribers","subscription_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/subscription","commits_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/commits{/sha}","git_commits_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/git/commits{/sha}","comments_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/comments{/number}","issue_comment_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/issues/comments{/number}","contents_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/contents/{+path}","compare_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/compare/{base}...{head}","merges_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/merges","archive_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/{archive_format}{/ref}","downloads_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/downloads","issues_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/issues{/number}","pulls_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/pulls{/number}","milestones_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/milestones{/number}","notifications_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/notifications{?since,all,participating}","labels_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/labels{/name}","releases_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/releases{/id}","deployments_url":"https://api.github.com/repos/marcoparenzan/IndustrialSimExperiments/deployments","created_at":"2025-08-23T00:25:52Z","updated_at":"2026-08-26T12:16:27Z","pushed_at":"2026-08-26T14:14:17Z","git_url":"git://github.com/marcoparenzan/IndustrialSimExperiments.git","ssh_url":"git@github.com:marcoparenzan/IndustrialSimExperiments.git","clone_url":"https://github.com/marcoparenzan/IndustrialSimExperiments.git","svn_url":"https://github.com/marcoparenzan/IndustrialSimExperiments","homepage":"","size":191,"stargazers_count":0,"watchers_count":0,"language":"C#","has_issues":true,"has_projects":true,"has_downloads":false,"has_wiki":true,"has_pages":false,"has_discussions":false,"forks_count":0,"mirror_url":null,"archived":false,"disabled":false,"open_issues_count":0,"license":{"key":"mit","name":"MIT License","spdx_id":"MIT","url":"https://api.github.com/licenses/mit","node_id":"MDc6TGljZW5zZTEz"},"allow_forking":true,"is_template":false,"web_commit_signoff_required":false,"has_pull_requests":true,"pull_request_creation_policy":"all","topics":["industrial-automation","industrial-iot","simulation"],"visibility":"public","forks":0,"open_issues":0,"watchers":0,"default_branch":"master","temp_clone_token":null,"network_count":0,"subscribers_count":0}
+
+---
+
+### TOOL — Web.FetchUrl — 16:27:08
+
+args: url=https://api.github.com/repos/marcoparenzan/ontly
+result: {"id":1345432231,"node_id":"R_kgDOUDGqpw","name":"ontly","full_name":"marcoparenzan/ontly","private":false,"owner":{"login":"marcoparenzan","id":76774,"node_id":"MDQ6VXNlcjc2Nzc0","avatar_url":"https://avatars.githubusercontent.com/u/76774?v=4","gravatar_id":"","url":"https://api.github.com/users/marcoparenzan","html_url":"https://github.com/marcoparenzan","followers_url":"https://api.github.com/users/marcoparenzan/followers","following_url":"https://api.github.com/users/marcoparenzan/following{/other_user}","gists_url":"https://api.github.com/users/marcoparenzan/gists{/gist_id}","starred_url":"https://api.github.com/users/marcoparenzan/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/marcoparenzan/subscriptions","organizations_url":"https://api.github.com/users/marcoparenzan/orgs","repos_url":"https://api.github.com/users/marcoparenzan/repos","events_url":"https://api.github.com/users/marcoparenzan/events{/privacy}","received_events_url":"https://api.github.com/users/marcoparenzan/received_events","type":"User","user_view_type":"public","site_admin":false},"html_url":"https://github.com/marcoparenzan/ontly","description":"Ontly is a **domain-first** YAML contract compiler for C# and Python. You describe scalars, composite types, interfaces, and physical quantities once; Ontly validates the graph and compiles it to strongly typed C# and Python, so both sides of a boundary share the same rules by construction.","fork":false,"url":"https://api.github.com/repos/marcoparenzan/ontly","forks_url":"https://api.github.com/repos/marcoparenzan/ontly/forks","keys_url":"https://api.github.com/repos/marcoparenzan/ontly/keys{/key_id}","collaborators_url":"https://api.github.com/repos/marcoparenzan/ontly/collaborators{/collaborator}","teams_url":"https://api.github.com/repos/marcoparenzan/ontly/teams","hooks_url":"https://api.github.com/repos/marcoparenzan/ontly/hooks","issue_events_url":"https://api.github.com/repos/marcoparenzan/ontly/issues/events{/number}","events_url":"https://api.github.com/repos/marcoparenzan/ontly/events","assignees_url":"https://api.github.com/repos/marcoparenzan/ontly/assignees{/user}","branches_url":"https://api.github.com/repos/marcoparenzan/ontly/branches{/branch}","tags_url":"https://api.github.com/repos/marcoparenzan/ontly/tags","blobs_url":"https://api.github.com/repos/marcoparenzan/ontly/git/blobs{/sha}","git_tags_url":"https://api.github.com/repos/marcoparenzan/ontly/git/tags{/sha}","git_refs_url":"https://api.github.com/repos/marcoparenzan/ontly/git/refs{/sha}","trees_url":"https://api.github.com/repos/marcoparenzan/ontly/git/trees{/sha}","statuses_url":"https://api.github.com/repos/marcoparenzan/ontly/statuses/{sha}","languages_url":"https://api.github.com/repos/marcoparenzan/ontly/languages","stargazers_url":"https://api.github.com/repos/marcoparenzan/ontly/stargazers","contributors_url":"https://api.github.com/repos/marcoparenzan/ontly/contributors","subscribers_url":"https://api.github.com/repos/marcoparenzan/ontly/subscribers","subscription_url":"https://api.github.com/repos/marcoparenzan/ontly/subscription","commits_url":"https://api.github.com/repos/marcoparenzan/ontly/commits{/sha}","git_commits_url":"https://api.github.com/repos/marcoparenzan/ontly/git/commits{/sha}","comments_url":"https://api.github.com/repos/marcoparenzan/ontly/comments{/number}","issue_comment_url":"https://api.github.com/repos/marcoparenzan/ontly/issues/comments{/number}","contents_url":"https://api.github.com/repos/marcoparenzan/ontly/contents/{+path}","compare_url":"https://api.github.com/repos/marcoparenzan/ontly/compare/{base}...{head}","merges_url":"https://api.github.com/repos/marcoparenzan/ontly/merges","archive_url":"https://api.github.com/repos/marcoparenzan/ontly/{archive_format}{/ref}","downloads_url":"https://api.github.com/repos/marcoparenzan/ontly/downloads","issues_url":"https://api.github.com/repos/marcoparenzan/ontly/issues{/number}","pulls_url":"https://api.github.com/repos/marcoparenzan/ontly/pulls{/number}","milestones_url":"https://api.github.com/repos/marcoparenzan/ontly/milestones{/number}","notifications_url":"https://api.github.com/repos/marcoparenzan/ontly/notifications{?since,all,participating}","labels_url":"https://api.github.com/repos/marcoparenzan/ontly/labels{/name}","releases_url":"https://api.github.com/repos/marcoparenzan/ontly/releases{/id}","deployments_url":"https://api.github.com/repos/marcoparenzan/ontly/deployments","created_at":"2026-08-24T21:45:01Z","updated_at":"2026-08-24T23:17:14Z","pushed_at":"2026-08-24T23:16:56Z","git_url":"git://github.com/marcoparenzan/ontly.git","ssh_url":"git@github.com:marcoparenzan/ontly.git","clone_url":"https://github.com/marcoparenzan/ontly.git","svn_url":"https://github.com/marcoparenzan/ontly","homepage":"","size":1010,"stargazers_count":0,"watchers_count":0,"language":"C#","has_issues":true,"has_projects":true,"has_downloads":false,"has_wiki":true,"has_pages":false,"has_discussions":false,"forks_count":0,"mirror_url":null,"archived":false,"disabled":false,"open_issues_count":0,"license":{"key":"mit","name":"MIT License","spdx_id":"MIT","url":"https://api.github.com/licenses/mit","node_id":"MDc6TGljZW5zZTEz"},"allow_forking":true,"is_template":false,"web_commit_signoff_required":false,"has_pull_requests":true,"pull_request_creation_policy":"all","topics":[],"visibility":"public","forks":0,"open_issues":0,"watchers":0,"default_branch":"main","temp_clone_token":null,"network_count":0,"subscribers_count":0}
+
+---
+
+### TOOL — Web.FetchUrl — 16:27:08
+
+args: url=https://api.github.com/repos/marcoparenzan/MicroTalk
+result: {"id":1338896563,"node_id":"R_kgDOT83wsw","name":"MicroTalk","full_name":"marcoparenzan/MicroTalk","private":false,"owner":{"login":"marcoparenzan","id":76774,"node_id":"MDQ6VXNlcjc2Nzc0","avatar_url":"https://avatars.githubusercontent.com/u/76774?v=4","gravatar_id":"","url":"https://api.github.com/users/marcoparenzan","html_url":"https://github.com/marcoparenzan","followers_url":"https://api.github.com/users/marcoparenzan/followers","following_url":"https://api.github.com/users/marcoparenzan/following{/other_user}","gists_url":"https://api.github.com/users/marcoparenzan/gists{/gist_id}","starred_url":"https://api.github.com/users/marcoparenzan/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/marcoparenzan/subscriptions","organizations_url":"https://api.github.com/users/marcoparenzan/orgs","repos_url":"https://api.github.com/users/marcoparenzan/repos","events_url":"https://api.github.com/users/marcoparenzan/events{/privacy}","received_events_url":"https://api.github.com/users/marcoparenzan/received_events","type":"User","user_view_type":"public","site_admin":false},"html_url":"https://github.com/marcoparenzan/MicroTalk","description":"MicroTalk is an experimental compiler for an incremental subset of **IEC 61131-3 Structured Text**. It is written in .NET 10 and distributed as the `microtalk` .NET global tool.","fork":false,"url":"https://api.github.com/repos/marcoparenzan/MicroTalk","forks_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/forks","keys_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/keys{/key_id}","collaborators_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/collaborators{/collaborator}","teams_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/teams","hooks_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/hooks","issue_events_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/issues/events{/number}","events_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/events","assignees_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/assignees{/user}","branches_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/branches{/branch}","tags_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/tags","blobs_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/git/blobs{/sha}","git_tags_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/git/tags{/sha}","git_refs_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/git/refs{/sha}","trees_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/git/trees{/sha}","statuses_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/statuses/{sha}","languages_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/languages","stargazers_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/stargazers","contributors_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/contributors","subscribers_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/subscribers","subscription_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/subscription","commits_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/commits{/sha}","git_commits_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/git/commits{/sha}","comments_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/comments{/number}","issue_comment_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/issues/comments{/number}","contents_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/contents/{+path}","compare_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/compare/{base}...{head}","merges_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/merges","archive_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/{archive_format}{/ref}","downloads_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/downloads","issues_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/issues{/number}","pulls_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/pulls{/number}","milestones_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/milestones{/number}","notifications_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/notifications{?since,all,participating}","labels_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/labels{/name}","releases_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/releases{/id}","deployments_url":"https://api.github.com/repos/marcoparenzan/MicroTalk/deployments","created_at":"2026-08-18T22:46:33Z","updated_at":"2026-08-19T06:27:11Z","pushed_at":"2026-08-18T22:49:48Z","git_url":"git://github.com/marcoparenzan/MicroTalk.git","ssh_url":"git@github.com:marcoparenzan/MicroTalk.git","clone_url":"https://github.com/marcoparenzan/MicroTalk.git","svn_url":"https://github.com/marcoparenzan/MicroTalk","homepage":null,"size":18165,"stargazers_count":1,"watchers_count":1,"language":"Makefile","has_issues":true,"has_projects":true,"has_downloads":false,"has_wiki":true,"has_pages":false,"has_discussions":false,"forks_count":0,"mirror_url":null,"archived":false,"disabled":false,"open_issues_count":0,"license":{"key":"mit","name":"MIT License","spdx_id":"MIT","url":"https://api.github.com/licenses/mit","node_id":"MDc6TGljZW5zZTEz"},"allow_forking":true,"is_template":false,"web_commit_signoff_required":false,"has_pull_requests":true,"pull_request_creation_policy":"all","topics":[],"visibility":"public","forks":0,"open_issues":0,"watchers":1,"default_branch":"main","temp_clone_token":null,"network_count":0,"subscribers_count":0}
+
+---
+
+### TOOL — Web.FetchUrl — 16:27:08
+
+args: url=https://api.github.com/repos/marcoparenzan/TheMESThing
+result: {"id":1266196403,"node_id":"R_kgDOS3ifsw","name":"TheMESThing","full_name":"marcoparenzan/TheMESThing","private":false,"owner":{"login":"marcoparenzan","id":76774,"node_id":"MDQ6VXNlcjc2Nzc0","avatar_url":"https://avatars.githubusercontent.com/u/76774?v=4","gravatar_id":"","url":"https://api.github.com/users/marcoparenzan","html_url":"https://github.com/marcoparenzan","followers_url":"https://api.github.com/users/marcoparenzan/followers","following_url":"https://api.github.com/users/marcoparenzan/following{/other_user}","gists_url":"https://api.github.com/users/marcoparenzan/gists{/gist_id}","starred_url":"https://api.github.com/users/marcoparenzan/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/marcoparenzan/subscriptions","organizations_url":"https://api.github.com/users/marcoparenzan/orgs","repos_url":"https://api.github.com/users/marcoparenzan/repos","events_url":"https://api.github.com/users/marcoparenzan/events{/privacy}","received_events_url":"https://api.github.com/users/marcoparenzan/received_events","type":"User","user_view_type":"public","site_admin":false},"html_url":"https://github.com/marcoparenzan/TheMESThing","description":"The MES Thing","fork":false,"url":"https://api.github.com/repos/marcoparenzan/TheMESThing","forks_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/forks","keys_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/keys{/key_id}","collaborators_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/collaborators{/collaborator}","teams_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/teams","hooks_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/hooks","issue_events_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/issues/events{/number}","events_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/events","assignees_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/assignees{/user}","branches_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/branches{/branch}","tags_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/tags","blobs_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/git/blobs{/sha}","git_tags_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/git/tags{/sha}","git_refs_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/git/refs{/sha}","trees_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/git/trees{/sha}","statuses_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/statuses/{sha}","languages_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/languages","stargazers_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/stargazers","contributors_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/contributors","subscribers_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/subscribers","subscription_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/subscription","commits_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/commits{/sha}","git_commits_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/git/commits{/sha}","comments_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/comments{/number}","issue_comment_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/issues/comments{/number}","contents_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/contents/{+path}","compare_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/compare/{base}...{head}","merges_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/merges","archive_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/{archive_format}{/ref}","downloads_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/downloads","issues_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/issues{/number}","pulls_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/pulls{/number}","milestones_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/milestones{/number}","notifications_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/notifications{?since,all,participating}","labels_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/labels{/name}","releases_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/releases{/id}","deployments_url":"https://api.github.com/repos/marcoparenzan/TheMESThing/deployments","created_at":"2026-06-11T12:01:03Z","updated_at":"2026-06-18T11:58:53Z","pushed_at":"2026-06-18T11:58:50Z","git_url":"git://github.com/marcoparenzan/TheMESThing.git","ssh_url":"git@github.com:marcoparenzan/TheMESThing.git","clone_url":"https://github.com/marcoparenzan/TheMESThing.git","svn_url":"https://github.com/marcoparenzan/TheMESThing","homepage":null,"size":23122,"stargazers_count":0,"watchers_count":0,"language":"C#","has_issues":true,"has_projects":true,"has_downloads":false,"has_wiki":true,"has_pages":false,"has_discussions":false,"forks_count":0,"mirror_url":null,"archived":false,"disabled":false,"open_issues_count":0,"license":{"key":"mit","name":"MIT License","spdx_id":"MIT","url":"https://api.github.com/licenses/mit","node_id":"MDc6TGljZW5zZTEz"},"allow_forking":true,"is_template":false,"web_commit_signoff_required":false,"has_pull_requests":true,"pull_request_creation_policy":"all","topics":[],"visibility":"public","forks":0,"open_issues":0,"watchers":0,"default_branch":"main","temp_clone_token":null,"network_count":0,"subscribers_count":0}
+
+---
+
+### TOOL — Web.FetchUrl — 16:27:09
+
+args: url=https://api.github.com/repos/marcoparenzan/BlobBridge
+result: {"id":1151861435,"node_id":"R_kgDORKgCuw","name":"BlobBridge","full_name":"marcoparenzan/BlobBridge","private":false,"owner":{"login":"marcoparenzan","id":76774,"node_id":"MDQ6VXNlcjc2Nzc0","avatar_url":"https://avatars.githubusercontent.com/u/76774?v=4","gravatar_id":"","url":"https://api.github.com/users/marcoparenzan","html_url":"https://github.com/marcoparenzan","followers_url":"https://api.github.com/users/marcoparenzan/followers","following_url":"https://api.github.com/users/marcoparenzan/following{/other_user}","gists_url":"https://api.github.com/users/marcoparenzan/gists{/gist_id}","starred_url":"https://api.github.com/users/marcoparenzan/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/marcoparenzan/subscriptions","organizations_url":"https://api.github.com/users/marcoparenzan/orgs","repos_url":"https://api.github.com/users/marcoparenzan/repos","events_url":"https://api.github.com/users/marcoparenzan/events{/privacy}","received_events_url":"https://api.github.com/users/marcoparenzan/received_events","type":"User","user_view_type":"public","site_admin":false},"html_url":"https://github.com/marcoparenzan/BlobBridge","description":"Export data from multiple database sources to Azure Blob Storage, Azure Data Lake Storage Gen2, Azure Event Hubs, Azure Service Bus, and RabbitMQ using a simple CLI tool.","fork":false,"url":"https://api.github.com/repos/marcoparenzan/BlobBridge","forks_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/forks","keys_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/keys{/key_id}","collaborators_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/collaborators{/collaborator}","teams_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/teams","hooks_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/hooks","issue_events_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/issues/events{/number}","events_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/events","assignees_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/assignees{/user}","branches_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/branches{/branch}","tags_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/tags","blobs_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/git/blobs{/sha}","git_tags_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/git/tags{/sha}","git_refs_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/git/refs{/sha}","trees_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/git/trees{/sha}","statuses_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/statuses/{sha}","languages_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/languages","stargazers_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/stargazers","contributors_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/contributors","subscribers_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/subscribers","subscription_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/subscription","commits_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/commits{/sha}","git_commits_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/git/commits{/sha}","comments_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/comments{/number}","issue_comment_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/issues/comments{/number}","contents_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/contents/{+path}","compare_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/compare/{base}...{head}","merges_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/merges","archive_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/{archive_format}{/ref}","downloads_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/downloads","issues_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/issues{/number}","pulls_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/pulls{/number}","milestones_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/milestones{/number}","notifications_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/notifications{?since,all,participating}","labels_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/labels{/name}","releases_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/releases{/id}","deployments_url":"https://api.github.com/repos/marcoparenzan/BlobBridge/deployments","created_at":"2026-02-07T02:00:55Z","updated_at":"2026-08-08T18:09:39Z","pushed_at":"2026-02-12T13:27:05Z","git_url":"git://github.com/marcoparenzan/BlobBridge.git","ssh_url":"git@github.com:marcoparenzan/BlobBridge.git","clone_url":"https://github.com/marcoparenzan/BlobBridge.git","svn_url":"https://github.com/marcoparenzan/BlobBridge","homepage":"","size":133,"stargazers_count":0,"watchers_count":0,"language":"C#","has_issues":true,"has_projects":true,"has_downloads":false,"has_wiki":true,"has_pages":false,"has_discussions":false,"forks_count":0,"mirror_url":null,"archived":false,"disabled":false,"open_issues_count":0,"license":{"key":"mit","name":"MIT License","spdx_id":"MIT","url":"https://api.github.com/licenses/mit","node_id":"MDc6TGljZW5zZTEz"},"allow_forking":true,"is_template":false,"web_commit_signoff_required":false,"has_pull_requests":true,"pull_request_creation_policy":"all","topics":[],"visibility":"public","forks":0,"open_issues":0,"watchers":0,"default_branch":"main","temp_clone_token":null,"network_count":0,"subscribers_count":0}
+
+---
+
+### TOOL — FileSystem.WriteFile — 16:27:25
+
+args: relativePath=src/js/ActiveProjects.js, content=export class ActiveProjects {
+  constructor() {
+    this.root = document.querySelector('[data-active-projects]');
+    if (!this.root) return;
+    this.list = this.root.querySelector('[data-project-list]');
+    this.status = this.root.querySelector('[data-project-status]');
+    this.count = this.root.querySelector('[data-project-count]');
+    this.projects = this.catalog();
+  }
+
+  init() {
+    if (!this.root) return;
+    this.render();
+    this.refreshFromGitHub();
+  }
+
+  catalog() {
+    return [
+      { repo:'marcoparenzan.it', name:'marcoparenzan.it', area:'Personal web', language:'HTML', description:'Il codice sorgente di questo sito personale: blog, identità, corsi, fumetti, videogiochi e progetti.', accent:'lime' },
+      { repo:'orbitavintage', name:'Orbita Vintage', area:'Culture / Web', language:'JavaScript', description:'Trasmissioni dal futuro passato: B-movie, invasioni, esplorazioni spaziali e futuri impossibili raccolti da YouTube.', accent:'violet', website:'https://www.orbitavintage.it' },
+      { repo:'RalfAI', name:'RalfAI', area:'AI / Developer tools', language:'C#', description:'Un agente autonomo da riga di comando per sviluppare applicazioni e svolgere attività di coding.', accent:'azure' },
+      { repo:'PySharp', name:'PySharp', area:'Runtime / .NET', language:'C#', description:'Interprete Python 3.x scritto da zero in C# e .NET 10, incorporabile come libreria senza runtime CPython nativo.', accent:'lime', website:'https://www.pysharp.it/' },
+      { repo:'IndustrialSimExperiments', name:'Industrial Sim Experiments', area:'Industrial IoT / Simulation', language:'C#', description:'Piattaforma modulare per simulare processi industriali in tempo reale ed esporli tramite adapter OPC UA, MQTT e dashboard console.', accent:'azure' },
+      { repo:'ontly', name:'ontly', area:'Domain modeling / Code generation', language:'C#', description:'Compilatore di contratti YAML domain-first che genera modelli fortemente tipizzati per C# e Python a partire da regole condivise.', accent:'violet' },
+      { repo:'MicroTalk', name:'MicroTalk', area:'Industrial automation / Compiler', language:'.NET', description:'Compilatore sperimentale per un sottoinsieme incrementale di IEC 61131-3 Structured Text, distribuito come tool globale .NET.', accent:'lime' },
+      { repo:'TheIoTThing', name:'TheIoTThing', area:'IoT / Orchestration', language:'C#', description:'Orchestratore di servizi a plugin con host Blazor, API HTTP e flussi dataflow visuali configurabili in YAML.', accent:'azure' },
+      { repo:'TheMESThing', name:'TheMESThing', area:'Industry / MES', language:'C#', description:'Piattaforma MES su .NET 10 con Azure IoT Hub, produzione, monitoraggio macchine, OEE/KPI e integrazione Microsoft 365.', accent:'violet' },
+      { repo:'communityactivity', name:'Community Activity', area:'Community / Knowledge', language:'Content', description:'Presentazioni, esempi e materiali degli eventi 1nn0va organizzati a Pordenone, con slide e demo degli speaker.', accent:'lime' },
+      { repo:'BlobBridge', name:'BlobBridge', area:'Data / CLI', language:'C#', description:'CLI per esportare dati SQL Server e PostgreSQL verso Azure Storage, Data Lake, Event Hubs, Service Bus e RabbitMQ.', accent:'azure' }
+    ].map(project => ({ ...project, url:`https://github.com/marcoparenzan/${project.repo}` }));
+  }
+
+  escape(value) {
+    const node = document.createElement('span');
+    node.textContent = value ?? '';
+    return node.innerHTML;
+  }
+
+  render() {
+    if (this.count) this.count.textContent = String(this.projects.length);
+    this.list.innerHTML = this.projects.map((project, index) => {
+      const updated = project.updatedAt ? new Intl.DateTimeFormat('it-IT', {day:'2-digit',month:'short',year:'numeric'}).format(new Date(project.updatedAt)) : 'Dati locali';
+      const description = project.apiDescription || project.description;
+      return `<article class="group flex min-h-[24rem] flex-col border border-white/15 p-7 transition hover:border-${project.accent}"><div class="flex items-start justify-between gap-4"><div><p class="font-mono text-[10px] uppercase tracking-[.25em] text-${project.accent}">${this.escape(project.area)}</p><h3 class="mt-3 text-3xl font-semibold tracking-tight">${this.escape(project.name)}</h3></div><span class="font-mono text-xs text-paper/20">${String(index + 1).padStart(2,'0')}</span></div><p class="mt-6 flex-1 text-lg leading-relaxed text-paper/55">${this.escape(description)}</p><div class="mt-8 flex flex-wrap gap-2 font-mono text-[10px] uppercase tracking-widest"><span class="border border-white/15 px-3 py-2">${this.escape(project.language || 'N/D')}</span>${project.license ? `<span class="border border-white/15 px-3 py-2">${this.escape(project.license)}</span>` : ''}<span class="border border-white/15 px-3 py-2 text-paper/45">Agg. ${updated}</span></div><div class="mt-7 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-5 font-mono text-[10px] uppercase tracking-widest"><a href="${project.url}" target="_blank" rel="noopener noreferrer" class="text-${project.accent} hover:text-white">Repository GitHub ↗</a>${project.website ? `<a href="${project.website}" target="_blank" rel="noopener noreferrer" class="text-paper/45 hover:text-white">Sito ↗</a>` : ''}</div></article>`;
+    }).join('');
+  }
+
+  async refreshFromGitHub() {
+    const results = await Promise.allSettled(this.projects.map(async project => {
+      const response = await fetch(`https://api.github.com/repos/marcoparenzan/${project.repo}`, { headers:{ Accept:'application/vnd.github+json' } });
+      if (!response.ok) throw new Error(String(response.status));
+      const data = await response.json();
+      project.apiDescription = data.description;
+      project.language = data.language || project.language;
+      project.updatedAt = data.pushed_at || data.updated_at;
+      project.license = data.license?.spdx_id;
+      project.website = data.homepage || project.website;
+      project.url = data.html_url;
+      return project;
+    }));
+    const loaded = results.filter(result => result.status === 'fulfilled').length;
+    this.render();
+    this.status.textContent = loaded === this.projects.length ? 'Dati GitHub aggiornati in tempo reale' : `Dati GitHub: ${loaded}/${this.projects.length} repository aggiornati`;
+  }
+}
+result: OK — written src/js/ActiveProjects.js (6329 chars)
+
+---
+
+### TOOL — FileSystem.ReadFile — 16:27:30
+
+args: relativePath=src/js/ActiveProjects.js
+result: export class ActiveProjects {
+  constructor() {
+    this.root = document.querySelector('[data-active-projects]');
+    if (!this.root) return;
+    this.list = this.root.querySelector('[data-project-list]');
+    this.status = this.root.querySelector('[data-project-status]');
+    this.count = this.root.querySelector('[data-project-count]');
+    this.projects = this.catalog();
+  }
+
+  init() {
+    if (!this.root) return;
+    this.render();
+    this.refreshFromGitHub();
+  }
+
+  catalog() {
+    return [
+      { repo:'marcoparenzan.it', name:'marcoparenzan.it', area:'Personal web', language:'HTML', description:'Il codice sorgente di questo sito personale: blog, identità, corsi, fumetti, videogiochi e progetti.', accent:'lime' },
+      { repo:'orbitavintage', name:'Orbita Vintage', area:'Culture / Web', language:'JavaScript', description:'Trasmissioni dal futuro passato: B-movie, invasioni, esplorazioni spaziali e futuri impossibili raccolti da YouTube.', accent:'violet', website:'https://www.orbitavintage.it' },
+      { repo:'RalfAI', name:'RalfAI', area:'AI / Developer tools', language:'C#', description:'Un agente autonomo da riga di comando per sviluppare applicazioni e svolgere attività di coding.', accent:'azure' },
+      { repo:'PySharp', name:'PySharp', area:'Runtime / .NET', language:'C#', description:'Interprete Python 3.x scritto da zero in C# e .NET 10, incorporabile come libreria senza runtime CPython nativo.', accent:'lime', website:'https://www.pysharp.it/' },
+      { repo:'IndustrialSimExperiments', name:'Industrial Sim Experiments', area:'Industrial IoT / Simulation', language:'C#', description:'Piattaforma modulare per simulare processi industriali in tempo reale ed esporli tramite adapter OPC UA, MQTT e dashboard console.', accent:'azure' },
+      { repo:'ontly', name:'ontly', area:'Domain modeling / Code generation', language:'C#', description:'Compilatore di contratti YAML domain-first che genera modelli fortemente tipizzati per C# e Python a partire da regole condivise.', accent:'violet' },
+      { repo:'MicroTalk', name:'MicroTalk', area:'Industrial automation / Compiler', language:'.NET', description:'Compilatore sperimentale per un sottoinsieme incrementale di IEC 61131-3 Structured Text, distribuito come tool globale .NET.', accent:'lime' },
+      { repo:'TheIoTThing', name:'TheIoTThing', area:'IoT / Orchestration', language:'C#', description:'Orchestratore di servizi a plugin con host Blazor, API HTTP e flussi dataflow visuali configurabili in YAML.', accent:'azure' },
+      { repo:'TheMESThing', name:'TheMESThing', area:'Industry / MES', language:'C#', description:'Piattaforma MES su .NET 10 con Azure IoT Hub, produzione, monitoraggio macchine, OEE/KPI e integrazione Microsoft 365.', accent:'violet' },
+      { repo:'communityactivity', name:'Community Activity', area:'Community / Knowledge', language:'Content', description:'Presentazioni, esempi e materiali degli eventi 1nn0va organizzati a Pordenone, con slide e demo degli speaker.', accent:'lime' },
+      { repo:'BlobBridge', name:'BlobBridge', area:'Data / CLI', language:'C#', description:'CLI per esportare dati SQL Server e PostgreSQL verso Azure Storage, Data Lake, Event Hubs, Service Bus e RabbitMQ.', accent:'azure' }
+    ].map(project => ({ ...project, url:`https://github.com/marcoparenzan/${project.repo}` }));
+  }
+
+  escape(value) {
+    const node = document.createElement('span');
+    node.textContent = value ?? '';
+    return node.innerHTML;
+  }
+
+  render() {
+    if (this.count) this.count.textContent = String(this.projects.length);
+    this.list.innerHTML = this.projects.map((project, index) => {
+      const updated = project.updatedAt ? new Intl.DateTimeFormat('it-IT', {day:'2-digit',month:'short',year:'numeric'}).format(new Date(project.updatedAt)) : 'Dati locali';
+      const description = project.apiDescription || project.description;
+      return `<article class="group flex min-h-[24rem] flex-col border border-white/15 p-7 transition hover:border-${project.accent}"><div class="flex items-start justify-between gap-4"><div><p class="font-mono text-[10px] uppercase tracking-[.25em] text-${project.accent}">${this.escape(project.area)}</p><h3 class="mt-3 text-3xl font-semibold tracking-tight">${this.escape(project.name)}</h3></div><span class="font-mono text-xs text-paper/20">${String(index + 1).padStart(2,'0')}</span></div><p class="mt-6 flex-1 text-lg leading-relaxed text-paper/55">${this.escape(description)}</p><div class="mt-8 flex flex-wrap gap-2 font-mono text-[10px] uppercase tracking-widest"><span class="border border-white/15 px-3 py-2">${this.escape(project.language || 'N/D')}</span>${project.license ? `<span class="border border-white/15 px-3 py-2">${this.escape(project.license)}</span>` : ''}<span class="border border-white/15 px-3 py-2 text-paper/45">Agg. ${updated}</span></div><div class="mt-7 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-5 font-mono text-[10px] uppercase tracking-widest"><a href="${project.url}" target="_blank" rel="noopener noreferrer" class="text-${project.accent} hover:text-white">Repository GitHub ↗</a>${project.website ? `<a href="${project.website}" target="_blank" rel="noopener noreferrer" class="text-paper/45 hover:text-white">Sito ↗</a>` : ''}</div></article>`;
+    }).join('');
+  }
+
+  async refreshFromGitHub() {
+    const results = await Promise.allSettled(this.projects.map(async project => {
+      const response = await fetch(`https://api.github.com/repos/marcoparenzan/${project.repo}`, { headers:{ Accept:'application/vnd.github+json' } });
+      if (!response.ok) throw new Error(String(response.status));
+      const data = await response.json();
+      project.apiDescription = data.description;
+      project.language = data.language || project.language;
+      project.updatedAt = data.pushed_at || data.updated_at;
+      project.license = data.license?.spdx_id;
+      project.website = data.homepage || project.website;
+      project.url = data.html_url;
+      return project;
+    }));
+    const loaded = results.filter(result => result.status === 'fulfilled').length;
+    this.render();
+    this.status.textContent = loaded === this.projects.length ? 'Dati GitHub aggiornati in tempo reale' : `Dati GitHub: ${loaded}/${this.projects.length} repository aggiornati`;
+  }
+}
+
+---
+
+### TOOL — FileSystem.ReadFile — 16:27:30
+
+args: relativePath=src/progetti.html
+result: <!doctype html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="I progetti software attivi di Marco Parenzan: AI, IoT, MES, developer tools, community e web."><title>Progetti attivi — Marco Parenzan</title><script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={theme:{extend:{colors:{ink:'#080b0f',paper:'#eef0e9',lime:'#c6ff4a',azure:'#5db7ff',violet:'#9b87f5'},fontFamily:{sans:['Inter','system-ui','sans-serif'],mono:['ui-monospace','monospace']}}}}</script><style>.grid-bg{background-image:linear-gradient(rgba(93,183,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(93,183,255,.04) 1px,transparent 1px);background-size:32px 32px}</style></head><body class="min-h-screen bg-ink text-paper antialiased selection:bg-lime selection:text-ink"><header data-site-header class="sticky top-0 z-50 border-b border-white/10 bg-ink/85 backdrop-blur-xl"></header><main data-active-projects><section class="relative overflow-hidden border-b border-white/10"><div class="grid-bg absolute inset-0"></div><div class="relative mx-auto max-w-7xl px-5 py-24 lg:px-8"><p class="flex items-center gap-3 font-mono text-xs uppercase tracking-[.3em] text-lime"><span class="size-2 animate-pulse rounded-full bg-lime"></span> Build / Learn / Share</p><h1 class="mt-7 max-w-5xl text-6xl font-semibold leading-[.88] tracking-[-.06em] sm:text-8xl">Progetti<br><span class="text-azure">attivi.</span></h1><p class="mt-9 max-w-3xl text-xl leading-relaxed text-paper/60">Software, esperimenti e contenuti che sto costruendo. Dall’IoT industriale agli agenti AI, passando per strumenti dati, community e cultura vintage.</p><div class="mt-10 flex flex-wrap gap-3 font-mono text-xs uppercase tracking-widest"><a href="#repository" class="bg-lime px-6 py-3 font-bold text-ink hover:bg-white">Esplora i repository ↓</a><a href="https://github.com/marcoparenzan" target="_blank" rel="noopener noreferrer" class="border border-white/20 px-6 py-3 hover:border-azure hover:text-azure">Profilo GitHub ↗</a></div></div></section><section class="mx-auto max-w-7xl px-5 py-16 lg:px-8"><div class="grid gap-px bg-white/10 sm:grid-cols-3"><div class="bg-ink p-7"><span class="font-mono text-[10px] uppercase tracking-widest text-paper/35">REPOSITORY</span><strong data-project-count class="mt-3 block text-4xl text-lime">8</strong></div><div class="bg-ink p-7"><span class="font-mono text-[10px] uppercase tracking-widest text-paper/35">FOCUS</span><strong class="mt-3 block text-xl">AI · IoT · Data · Web</strong></div><div class="bg-ink p-7"><span class="font-mono text-[10px] uppercase tracking-widest text-paper/35">STATO</span><strong class="mt-3 flex items-center gap-2 text-xl"><span class="size-2 rounded-full bg-lime"></span> In evoluzione</strong></div></div></section><section id="repository" class="border-y border-white/10 bg-white/[.025]"><div class="mx-auto max-w-7xl px-5 py-16 lg:px-8"><div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end"><div><p class="font-mono text-xs uppercase tracking-[.3em] text-azure">GitHub / Public</p><h2 class="mt-4 text-4xl font-semibold">Cosa sto costruendo.</h2></div><p data-project-status class="font-mono text-[10px] uppercase tracking-widest text-paper/35" aria-live="polite">Aggiornamento dati GitHub…</p></div><div data-project-list class="mt-10 grid gap-5 md:grid-cols-2"></div></div></section><section class="mx-auto max-w-7xl px-5 py-16 lg:px-8"><div class="border-l-2 border-lime pl-6"><p class="font-mono text-xs uppercase tracking-widest text-lime">Open by default</p><p class="mt-4 max-w-3xl text-2xl leading-relaxed text-paper/65">Codice, architetture e documentazione sono parte del processo: i repository raccontano tanto il risultato quanto il percorso.</p></div></section></main><footer data-site-footer></footer><script type="module" src="js/main.js"></script></body></html>
+
+---
+
+### TOOL — FileSystem.ReadFile — 16:27:30
+
+args: relativePath=PROMPTS.md
+result: # Registro obiettivi
+
+1. **Richiesta:** "Nel menù sopra vorrei fare un menù unico \"Interessi\" con IoT, C64, Games, Fumetti, Corsi Universitari, Orbita Vintage. Ogni interesse ha una sua cartella dedicata in cui dentro si svilupperanno."
+   **Intervento previsto:** riorganizzare la navigazione in un menu unico “Interessi” e spostare ogni area nella propria cartella, aggiornando tutti i percorsi interni e mantenendo compatibilità con i vecchi URL.
+
+2. **Richiesta:** "Vorrei aggiornare la pagina di IoT con i seguenti temi con pagine dedicate: Azure IoT Hub, Azure Event Grid, Azure IoT Operations, OPC UA, Ontologia, Fabric IQ, Microsoft Fabric."
+   **Intervento previsto:** trasformare la sezione IoT in un indice tematico e creare sette pagine dedicate, collegate tra loro e predisposte per futuri approfondimenti.
+
+3. **Richiesta:** "tra i fumetti le pagine legate ad un tema comune vanno in sottocartelle"
+   **Intervento previsto:** raggruppare fisicamente le pagine Fumetti in sottocartelle tematiche, aggiornando collegamenti, import e navigazione, e mantenendo compatibili i vecchi URL.
+
+4. **Richiesta:** "Vorrei creare un altro interesse: Embedded Electronics for IoT. OPTA; Arduino e Arduino Q; ESP32; Raspberry Pi; RP2040/2050; nanoFramework. Famiglie di prodotti: Shelly, Tuya, Tapo, TP-Link, Tenda."
+   **Intervento previsto:** creare una nuova area Embedded Electronics con cartella dedicata, indice diviso tra piattaforme e prodotti, pagine specifiche per ogni tema e integrazione nel menu Interessi.
+
+5. **Richiesta:** "Aggiungi un interesse sulla filosofia. L'interesse è legato nel processo di sviluppo software. Le metafore; il domain; l'espressività dei linguaggi di programmazione; Aristotele; Object Orientation; Domain Driven Design; L'ente."
+   **Intervento previsto:** creare una sezione Filosofia e Software con cartella dedicata, indice concettuale e sette approfondimenti collegati, aggiungendola al menu Interessi.
+
+6. **Richiesta:** "In IoT aggiungerei un punto Unified Namespace, MQTT, TimeSeries, Anomaly Detection ISA 95 ISO 22400 Siemens S7"
+   **Intervento previsto:** ampliare IoT con sette pagine dedicate a comunicazione, architettura dati, analytics, standard industriali e integrazione PLC, riorganizzando l’indice per aree tematiche.
+
+7. **Richiesta:** "Vorrei aggiungere un interesse Film: War Games, Blade Runner, Apollo 13, Star Trek, Star Trek tutto totale (serie, film)."
+   **Intervento previsto:** creare una sezione Film con schede dedicate ai tre film e una guida completa a Star Trek, organizzata in sottocartelle per film e franchise e collegata dal menu Interessi.
+
+8. **Richiesta:** "aggiungi dei film: Gumball, Cannonball Run"
+   **Intervento previsto:** aggiungere due schede nella raccolta Film, interpretando “Gumball” come *The Gumball Rally* e creando anche la pagina di *The Cannonball Run*, con contesto, trama, temi e navigazione coerente.
+
+9. **Richiesta:** "Aggiungi https://json-structure.org/ all'IoT"
+   **Intervento previsto:** verificare la risorsa JSON Structure e aggiungerla alla sezione IoT con una pagina dedicata e un collegamento alla fonte ufficiale.
+
+10. **Richiesta:** "Tra i progetti personali, puoi aggiungere: IndustrialSimExperiments, ontly, MicroTalk, TheMESThing, BlobBridge" (URL GitHub forniti con alcuni refusi).
+   **Intervento previsto:** verificare e normalizzare i repository indicati, aggiungere i nuovi progetti alla pagina Progetti attivi ed evitare duplicati per TheMESThing e BlobBridge già presenti.
+
+
+---
+
+### TOOL — StaticServer.Start — 16:27:31
+
+args: port=0
+result: http://127.0.0.1:52104
+
+---
+
+### AGENT — 16:27:36
+
+Aggiornerò la categoria **Progetti attivi** normalizzando gli URL GitHub forniti. Aggiungerò i tre repository nuovi — `IndustrialSimExperiments`, `ontly` e `MicroTalk` — e verificherò che `TheMESThing` e `BlobBridge`, già presenti, non vengano duplicati.
+Fatto. Ho aggiornato **Progetti attivi** aggiungendo:
+
+- **IndustrialSimExperiments**
+  - Simulazione di processi industriali
+  - Adapter OPC UA e MQTT
+  - Dashboard console in tempo reale
+
+- **ontly**
+  - Contratti domain-first in YAML
+  - Generazione di modelli tipizzati C# e Python
+
+- **MicroTalk**
+  - Compilatore sperimentale IEC 61131-3 Structured Text
+  - Tool globale .NET
+
+`TheMESThing` e `BlobBridge` erano già presenti: ho verificato e mantenuto una sola scheda per ciascuno.
+
+Ho inoltre:
+
+- corretto tutti i refusi negli URL GitHub;
+- verificato i repository pubblici;
+- aggiornato il contatore dinamico da **8 a 11 repository**;
+- mantenuto l’aggiornamento automatico di descrizione, linguaggio, licenza e ultima attività tramite GitHub API.
+
+### Anteprima
+
+**http://127.0.0.1:52104/progetti.html**
+
+---
+

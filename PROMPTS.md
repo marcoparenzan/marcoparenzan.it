@@ -26,3 +26,6 @@
 
 9. **Richiesta:** "Aggiungi https://json-structure.org/ all'IoT"
    **Intervento previsto:** verificare la risorsa JSON Structure e aggiungerla alla sezione IoT con una pagina dedicata e un collegamento alla fonte ufficiale.
+
+10. **Richiesta:** "Tra i progetti personali, puoi aggiungere: IndustrialSimExperiments, ontly, MicroTalk, TheMESThing, BlobBridge" (URL GitHub forniti con alcuni refusi).
+   **Intervento previsto:** verificare e normalizzare i repository indicati, aggiungere i nuovi progetti alla pagina Progetti attivi ed evitare duplicati per TheMESThing e BlobBridge già presenti.
